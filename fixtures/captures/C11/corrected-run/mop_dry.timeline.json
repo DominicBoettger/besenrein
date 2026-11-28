@@ -1,0 +1,124 @@
+[
+  {
+    "s": 0,
+    "http": 200,
+    "resp": "OK"
+  },
+  {
+    "s": 6.1,
+    "state": {
+      "dock": "drying",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 13.4,
+    "state": {
+      "dock": "drying",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 20.5,
+    "state": {
+      "dock": "drying",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 28.0,
+    "state": {
+      "dock": "drying",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 35.4,
+    "state": {
+      "dock": "drying",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 42.8,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 50.1,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 57.6,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 64.9,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 72.5,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 79.8,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 87.6,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 95.4,
+    "state": {
+      "dock": "drying",
+      "battery": 98,
+      "status": "docked",
+      "flag": "none"
+    }
+  }
+]

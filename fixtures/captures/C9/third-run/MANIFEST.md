@@ -1,0 +1,7 @@
+# C9 manifest (room cleaning, owner approved by chat)
+- Valetudo 2026.02.0 (e4c924f), firmware V6.65.529. Trace level set for the run and restored to info (verified). Source: sanitized live.
+- Request: `PUT /api/v2/robot/capabilities/MapSegmentationCapability` body `{"action":"start_segment_action","segment_ids":["6","5"],"iterations":2,"customOrder":true}` (two smallest rooms, selection order reversed vs. id order). Response `200 OK` (body text "OK").
+- Command frame (to-firmware, 115 bytes): `aa72b8...aa01 03 02 06 02 0000 0373 00000000 05 02 0000 0373 ...` : the two segment ids appear in the requested order (6 then 5), each followed by the iteration count 2. `customOrderSupport` is false in C3, yet the order of the request is preserved in the frame. Firmware acknowledgement `aa0eb8...aa0103008a` (same nonce).
+- Status timeline (room_start.timeline.json, 5 s polls): REST keeps `docked` while the dock reports `cleaning` (mop wash before leaving, ~160 s, flag `resumable`); `status=cleaning` is first seen at ~168 s. The request was repeated three times (earlier attempts were cut short and not kept); each time the pre-wash happened first.
+- return_home.jsonl: `PUT BasicControlCapability {"action":"home"}`: frame `aa0eb8...aa0101018b`, ack `aa0fb8...aa010100018a`; robot docked within ~36 s.
+- Files: room_start.jsonl, room_start.timeline.json, return_home.jsonl, return_home.timeline.json. Redactions: device id, nonce pseudonyms, wall clock removed; frames scanned for ASCII (none). Segment ids are not identifying; room names not exported.

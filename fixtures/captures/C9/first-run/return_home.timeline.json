@@ -1,0 +1,43 @@
+[
+ {
+  "s": 0,
+  "http": 200,
+  "resp": "OK"
+ },
+ {
+  "s": 6.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 12.6,
+  "state": {
+   "dock": "cleaning",
+   "battery": 98,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 18.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 98,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 25.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 98,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ }
+]

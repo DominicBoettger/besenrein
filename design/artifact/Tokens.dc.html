@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Design-Tokens</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 1000px; height: 760px; box-sizing: border-box; background: #0B0D11; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; padding: 40px 44px; display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; align-items: baseline; justify-content: space-between">
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 30px; letter-spacing: -0.01em">Design-Tokens</h1>
+<div style="font-size: 13px; color: #9BA4B3">Stack: React · Tailwind · shadcn/ui (Radix) · Karte: SVG-Prototyp, später three.js</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px">
+
+<div style="display: flex; flex-direction: column; gap: 26px">
+
+<section>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Farben</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #0B0D11; border: 1px solid #272C36; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Grund</div><div style="color: #9BA4B3">#0B0D11</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #14171D; border: 1px solid #272C36; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Fläche</div><div style="color: #9BA4B3">#14171D</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #1B1F27; border: 1px solid #272C36; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Erhöht</div><div style="color: #9BA4B3">#1B1F27</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #272C36; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Linie</div><div style="color: #9BA4B3">#272C36</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #EDEFF4; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Text</div><div style="color: #9BA4B3">#EDEFF4</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #9BA4B3; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Gedämpft</div><div style="color: #9BA4B3">#9BA4B3</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #F2A33A; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Akzent Amber</div><div style="color: #9BA4B3">#F2A33A</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #4CC9A6; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Teal, fertig</div><div style="color: #9BA4B3">#4CC9A6</div></div></div>
+<div style="display: flex; align-items: center; gap: 10px"><div style="width: 40px; height: 40px; border-radius: 10px; background: #FF7A66; flex: none"></div><div style="font-size: 12px; line-height: 1.35"><div style="font-weight: 600">Korall, Fehler</div><div style="color: #9BA4B3">#FF7A66</div></div></div>
+</div>
+</section>
+
+<section>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Typografie</div>
+<div style="margin-top: 12px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 30px; letter-spacing: -0.01em">J15</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Räume wählen</div>
+<div style="font-size: 15px">Reinigt Raum C · 24 min</div>
+<div style="font-size: 13px; color: #9BA4B3">Space Grotesk für Titel und Zahlen, Inter für Text. Kleinster Text 12 px, immer in Gedämpft oder heller.</div>
+</div>
+</section>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 26px">
+
+<section>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Komponenten</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center">
+<button style="height: 48px; padding: 0 22px; border-radius: 16px; border: 0; background: #F2A33A; color: #1A1204; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">Primär</button>
+<button style="height: 48px; padding: 0 20px; border-radius: 16px; border: 1px solid #272C36; background: #14171D; color: #EDEFF4; font: 500 15px Inter, system-ui, sans-serif; cursor: pointer">Sekundär</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px">
+<span style="height: 44px; padding: 0 16px; border-radius: 22px; border: 1.5px solid #F2A33A; background: #2A2116; color: #FFD9A0; font: 600 14px Inter, system-ui, sans-serif; display: inline-flex; align-items: center">aktiv</span>
+<span style="height: 44px; padding: 0 16px; border-radius: 22px; border: 1.5px dashed #4CC9A6; background: #14262A; color: #7FE0C4; font: 600 14px Inter, system-ui, sans-serif; display: inline-flex; align-items: center">als Nächstes</span>
+<span style="height: 44px; padding: 0 16px; border-radius: 22px; border: 1px solid #272C36; background: #14171D; color: #EDEFF4; font: 500 14px Inter, system-ui, sans-serif; display: inline-flex; align-items: center">Raum</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px">
+<span style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 16px; background: #14171D; border: 1px solid #272C36; font-size: 13px; color: #9BA4B3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F2A33A; display: inline-block"></span>Reinigt</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 16px; background: #14171D; border: 1px solid #272C36; font-size: 13px; color: #9BA4B3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #4CC9A6; display: inline-block"></span>Lädt</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 16px; background: #14171D; border: 1px solid #272C36; font-size: 13px; color: #9BA4B3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FF7A66; display: inline-block"></span>Fehler</span>
+</div>
+<div style="margin-top: 12px; font-size: 13px; color: #9BA4B3">Radien 12 / 16 / 20 px, Touch-Ziele mindestens 44 px, Text mindestens 4,5:1 Kontrast. Fokus: 2-px-Ring in Amber mit 2 px Abstand. Zustand nie nur über Farbe: fertig = Haken, folgt = gestrichelt, Fehler = Symbol.</div>
+</section>
+
+<section>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Karten-Sprache</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; margin-top: 12px; font-size: 13px; color: #9BA4B3">
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #232833; border: 1px solid #0B0D11; flex: none"></span>Raum</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #4A3A24; border: 2px solid #F2A33A; flex: none"></span>aktiver Raum</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #1F3A3A; border: 1.5px dashed #4CC9A6; flex: none"></span>vorgemerkt</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #1E3D36; flex: none"></span>fertig, mit Haken</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 22px; height: 0; border-top: 2.2px solid #F2A33A; flex: none"></span>gefahrener Weg</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 22px; height: 0; border-top: 2px dashed #8F6A2E; flex: none"></span>geplanter Weg</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 50%; background: #F2A33A; box-shadow: 0 0 0 5px rgba(242, 163, 58, 0.22); flex: none"></span>Roboter</span>
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 50%; background: #FF7A66; flex: none"></span>Hindernis</span>
+</div>
+</section>
+
+</div>
+</div>
+
+<section style="border-top: 1px solid #272C36; padding-top: 18px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">2.5D-Regeln für die Umsetzung</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 10px; font-size: 13px; line-height: 1.5; color: #C7CDD8">
+<div>Grundriss um −20° drehen, vertikal auf 66 % stauchen. Wände entstehen aus 12 gestapelten Ebenen mit Verlauf von #12151A nach #353E4B.</div>
+<div>Die Wandhöhe ist angenommen und nicht gemessen. Echte Tiefendaten liefert der Roboter über Valetudo nicht. Hindernisse bleiben Marker mit Foto.</div>
+<div>Prototyp ist SVG. Für Kippen per Touch, weiche Schatten und Kamerafahrten die Karte als eigenen Baustein mit three.js neu bauen, gleiche Farben.</div>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":760}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+{
+  "status": 200,
+  "records": [
+    {
+      "id": "afa83002-87db-43bb-b8ff-e4b38863a5d3",
+      "options": [
+        "off",
+        "normal",
+        "strong"
+      ],
+      "title": "Hair Cutting",
+      "description": "Control the hair cutting cycle that runs once docked after a cleanup.",
+      "value": "strong",
+      "value_type": "str"
+    },
+    {
+      "id": "224b6a0a-1a51-48d7-9d4d-61645399d368",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Hair Cutting Turbo",
+      "description": "Enabling this will run an even stronger hair cutting cycle on the next cleanup. Disables itself afterwards.",
+      "value": "off",
+      "value_type": "str"
+    },
+    {
+      "id": "75af01c4-5c24-4cb3-9619-41b46b6ce333",
+      "options": [
+        "off",
+        "high",
+        "normal"
+      ],
+      "title": "AI Obstacle Classification",
+      "description": "Controls whether and how hard the robot should try to actually understand and work around the encountered obstacles.",
+      "value": "normal",
+      "value_type": "str"
+    },
+    {
+      "id": "96a98473-d60c-4ed9-8ef4-b71f023085a0",
+      "options": [
+        "normal",
+        "quiet"
+      ],
+      "title": "Quiet Auto-Empty",
+      "description": "Reduces the noise level during the auto-empty process. Will also make it less effective.",
+      "value": "normal",
+      "value_type": "str"
+    },
+    {
+      "id": "ef7a7a7f-370b-485d-80fb-704206a9b354",
+      "options": [
+        "on",
+        "off"
+      ],
+      "title": "Cliff Sensors",
+      "description": "! DANGEROUS ! - This allows you to disable the cliff sensors. The robot WILL fall down stairs and possibly destroy itself if you do so.",
+      "value": "on",
+      "value_type": "str"
+    },
+    {
+      "id": "4b100fec-08d5-4227-9edf-eb0198d6ea20",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Carpet First",
+      "description": "When enabled, the robot will first clean all carpet areas before then continuing with the rest of the cleanup.",
+      "value": "off",
+      "value_type": "str"
+    },
+    {
+      "id": "d2ad3f99-c1b0-4195-9a98-4f13bdb0f1e8",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Deep Carpet Cleaning",
+      "description": "When enabled, the robot will automatically slowly clean detected carpets with twice the cleanup passes in alternating directions.",
+      "value": "off",
+      "value_type": "str"
+    },
+    {
+      "id": "f3ff1c65-9fe7-4312-b196-83ce91107fe8",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Increased Carpet Avoidance",
+      "description": "When enabled, when avoiding carpets, the robot will stay further away from them.",
+      "value": "off",
+      "value_type": "str"
+    },
+    {
+      "id": "d4688a29-a6e4-43c2-ab3a-08ddae40655c",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Stain Cleaning",
+      "description": "When enabled, during a clean the robot will detect stains and spills and will exert special care. Note that due to optical similarities, this feature is mutually exclusive to the PetObstacleAvoidance.",
+      "value": "off",
+      "value_type": "str"
+    },
+    {
+      "id": "12ec228f-6aae-4ba1-b85a-aa090ae4eb3e",
+      "options": [
+        "every_5_m2",
+        "every_10_m2",
+        "every_15_m2",
+        "every_20_m2",
+        "every_25_m2"
+      ],
+      "title": "Mop Cleaning Frequency",
+      "description": "Determine how often the robot should clean and re-wet its mopping pads during a cleanup.",
+      "value": "every_15_m2",
+      "value_type": "str"
+    },
+    {
+      "id": "c0ccbdfe-c942-41ac-a770-ad1efdc98f8b",
+      "options": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Mop Dock Mop Wash Intensity",
+      "description": "Higher settings mean more water and longer wash cycles.",
+      "value": "medium",
+      "value_type": "str"
+    },
+    {
+      "id": "8aa6f147-dbcc-44f6-a9f9-2a7f4fb59c7e",
+      "options": [
+        "every_cleanup",
+        "every_3_cleanups",
+        "every_5_cleanups",
+        "off"
+      ],
+      "title": "Mop Dock Self-cleaning Frequency",
+      "description": "Whether and how often the dock should perform its self-cleaning cycle",
+      "value": "every_cleanup",
+      "value_type": "str"
+    },
+    {
+      "id": "2fa33876-f5ad-444d-9084-d51eb7be4670",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Threshold Recognition",
+      "description": "Detect thresholds using the AI camera and act accordingly.",
+      "value": "on",
+      "value_type": "str"
+    },
+    {
+      "id": "17d539ff-51d3-49be-8b9e-29aa1e9c8d39",
+      "options": [
+        "off",
+        "on"
+      ],
+      "title": "Threshold Boost",
+      "description": "Automatically increase suction when over or near a threshold. Like carpet mode but for thresholds.",
+      "value": "on",
+      "value_type": "str"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "s": 0,
+    "http": 200,
+    "resp": "OK"
+  },
+  {
+    "s": 6.1,
+    "state": {
+      "dock": "emptying",
+      "battery": 96,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 13.3,
+    "state": {
+      "dock": "emptying",
+      "battery": 96,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 20.6,
+    "state": {
+      "dock": "emptying",
+      "battery": 96,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 28.0,
+    "state": {
+      "dock": "idle",
+      "battery": 96,
+      "status": "docked",
+      "flag": "none"
+    }
+  }
+]

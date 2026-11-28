@@ -1,0 +1,15 @@
+[package]
+name = "besenrein-firmware"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+default = ["runtime"]
+runtime = ["dep:besenrein-driver", "dep:besenrein-driver-j15"]
+
+[dependencies]
+besenrein-j15-platform = { path = "../driver-j15/platform" }
+besenrein-driver = { path = "../driver", optional = true }
+besenrein-driver-j15 = { path = "../driver-j15", optional = true }

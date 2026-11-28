@@ -1,0 +1,32 @@
+{
+  "GET /api/v2/valetudo/version": {
+    "status": 200,
+    "body": {
+      "release": "2026.02.0",
+      "commit": "e4c924f1cf68da2753133677cbef42efb6ff0c3f"
+    }
+  },
+  "GET /api/v2/robot": {
+    "status": 200,
+    "body": {
+      "manufacturer": "Eureka",
+      "modelName": "J15 Max Ultra",
+      "modelDetails": {
+        "supportedAttachments": [
+          "mop"
+        ],
+        "supportedDockComponents": [
+          "water_tank_clean",
+          "water_tank_dirty",
+          "dustbag"
+        ]
+      },
+      "implementation": "MideaJ15MaxUltraValetudoRobot"
+    }
+  },
+  "startup_banner": {
+    "firmware_version": "V6.65.529",
+    "obstacle_detection_ai_model_version": 5,
+    "js_runtime": "v22.18.0-Valetudo"
+  }
+}

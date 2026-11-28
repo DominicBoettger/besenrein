@@ -1,0 +1,66 @@
+{
+  "valetudo": "2026.02.0 (e4c924f)",
+  "source": "sanitized live, shape only; geometry, pixels and ids not exported; recorded while a short zone clean ran",
+  "topics": {
+    "valetudo/<id>/MapData/map-data": {
+      "messages_in_window": 70,
+      "qos": 0,
+      "retain": false,
+      "compressed_bytes": {
+        "min": 10990,
+        "max": 11466,
+        "last": 11341
+      },
+      "encoding": "zlib (78 9c header) over UTF-8 JSON",
+      "decompressed_bytes_last": 37995,
+      "json_top_level_fields": {
+        "__class": "str",
+        "metaData": "dict",
+        "size": "dict",
+        "pixelSize": "int",
+        "layers": "list[10]",
+        "entities": "list[15]"
+      },
+      "layer_count": 10,
+      "layer_types": [
+        "segment",
+        "wall"
+      ],
+      "layer_fields": [
+        "__class",
+        "compressedPixels",
+        "dimensions",
+        "metaData",
+        "pixels",
+        "type"
+      ],
+      "entity_type_counts": {
+        "obstacle": 4,
+        "carpet": 7,
+        "path": 2,
+        "charger_location": 1,
+        "robot_position": 1
+      }
+    },
+    "valetudo/<id>/MapData/map-data-hass": {
+      "messages_in_window": 64,
+      "qos": 0,
+      "retain": false,
+      "format": "PNG image",
+      "bytes": {
+        "min": 34678,
+        "max": 35154,
+        "last": 35029
+      },
+      "png_size_px": [
+        720,
+        480
+      ]
+    },
+    "valetudo/<id>/MapData/segments": {
+      "retain": true,
+      "format": "JSON object segment id -> display name (names redacted)",
+      "messages": 1
+    }
+  }
+}

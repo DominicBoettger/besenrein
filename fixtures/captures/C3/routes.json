@@ -1,0 +1,174 @@
+{
+  "/robot/capabilities/CarpetSensorModeControlCapability": {
+    "status": 200,
+    "body": {
+      "mode": "lift"
+    }
+  },
+  "/robot/capabilities/CarpetSensorModeControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedModes": [
+        "avoid",
+        "off",
+        "lift"
+      ]
+    }
+  },
+  "/robot/capabilities/MopDockMopWashTemperatureControlCapability": {
+    "status": 200,
+    "body": {
+      "temperature": "hot"
+    }
+  },
+  "/robot/capabilities/MopDockMopWashTemperatureControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedTemperatures": [
+        "cold",
+        "warm",
+        "hot"
+      ]
+    }
+  },
+  "/robot/capabilities/MopDockMopDryingTimeControlCapability": {
+    "status": 200,
+    "body": {
+      "duration": "2h"
+    }
+  },
+  "/robot/capabilities/MopDockMopDryingTimeControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedDurations": [
+        "2h",
+        "3h",
+        "cold"
+      ]
+    }
+  },
+  "/robot/capabilities/AutoEmptyDockAutoEmptyIntervalControlCapability": {
+    "status": 200,
+    "body": {
+      "interval": "normal"
+    }
+  },
+  "/robot/capabilities/AutoEmptyDockAutoEmptyIntervalControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedIntervals": [
+        "off",
+        "normal",
+        "frequent",
+        "infrequent"
+      ]
+    }
+  },
+  "/robot/capabilities/AutoEmptyDockAutoEmptyDurationControlCapability": {
+    "status": 200,
+    "body": {
+      "duration": "medium"
+    }
+  },
+  "/robot/capabilities/AutoEmptyDockAutoEmptyDurationControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedDurations": [
+        "short",
+        "medium",
+        "long"
+      ]
+    }
+  },
+  "/robot/capabilities/CleanRouteControlCapability": {
+    "status": 200,
+    "body": {
+      "route": "normal"
+    }
+  },
+  "/robot/capabilities/CleanRouteControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedRoutes": [
+        "quick",
+        "normal",
+        "deep"
+      ],
+      "mopOnly": [],
+      "oneTime": [
+        "quick"
+      ]
+    }
+  },
+  "/robot/capabilities/MopExtensionFurnitureLegHandlingControlCapability": {
+    "status": 200,
+    "body": {
+      "enabled": false
+    }
+  },
+  "/robot/capabilities/MopExtensionFurnitureLegHandlingControlCapability/properties": {
+    "status": 200,
+    "body": {}
+  },
+  "/robot/capabilities/MapSegmentMaterialControlCapability/properties": {
+    "status": 200,
+    "body": {
+      "supportedMaterials": [
+        "generic",
+        "wood",
+        "tile"
+      ]
+    }
+  },
+  "/robot/capabilities/ZoneCleaningCapability/properties": {
+    "status": 200,
+    "body": {
+      "zoneCount": {
+        "min": 1,
+        "max": 5
+      },
+      "iterationCount": {
+        "min": 1,
+        "max": 3
+      }
+    }
+  },
+  "/robot/capabilities/MapSegmentationCapability/properties": {
+    "status": 200,
+    "body": {
+      "iterationCount": {
+        "min": 1,
+        "max": 3
+      },
+      "customOrderSupport": false
+    }
+  },
+  "/robot/capabilities/FanSpeedControlCapability/presets": {
+    "status": 200,
+    "body": [
+      "min",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "/robot/capabilities/OperationModeControlCapability/presets": {
+    "status": 200,
+    "body": [
+      "vacuum_and_mop",
+      "vacuum",
+      "mop",
+      "vacuum_then_mop"
+    ]
+  },
+  "/robot/capabilities/WaterUsageControlCapability/presets": {
+    "status": 200,
+    "body": [
+      "min",
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  }
+}

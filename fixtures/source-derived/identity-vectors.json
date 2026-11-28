@@ -1,0 +1,25 @@
+[
+  {
+    "interfaces": {
+      "lo": "00:00:00:00:00:00",
+      "wlan0": "12:34:56:00:00:01",
+      "wlan1": "14:34:56:00:00:01",
+      "usb0": "12:34:56:00:00:01"
+    },
+    "identifier": "SecondaryHealthyIbex"
+  },
+  {
+    "interfaces": {
+      "eth0": "02:00:00:00:00:02",
+      "wlan0": "04:00:00:00:00:02"
+    },
+    "identifier": "BreakableHollowRail"
+  },
+  {
+    "interfaces": {
+      "wlan0": "36:00:00:00:00:03",
+      "eth0": "12:00:00:00:00:03"
+    },
+    "identifier": "MeaslyAcclaimedSnake"
+  }
+]

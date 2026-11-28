@@ -1,0 +1,95 @@
+name: Prepare draft
+on:
+  push:
+    tags: ['v*']
+permissions: {}
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6
+        with: {persist-credentials: false}
+      - run: python3 scripts/release-audit.py --builtin
+  build:
+    needs: guard
+    runs-on: ubuntu-24.04
+    permissions: {contents: read}
+    outputs:
+      notes: ${{ steps.inputs.outputs.notes }}
+      artifact: ${{ steps.upload.outputs.artifact-url }}
+    timeout-minutes: 90
+    env:
+      TAG: ${{ github.ref_name }}
+      RELEASE_SEQUENCE: ${{ vars.RELEASE_SEQUENCE }}
+      J15_RELEASE_PUBLIC_KEY_HEX: ${{ vars.J15_RELEASE_PUBLIC_KEY_HEX }}
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+    steps:
+      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: {node-version: '22'}
+      - name: Validate release inputs
+        id: inputs
+        shell: bash
+        run: |
+          mkdir delivery
+          python3 scripts/release-notes.py "$TAG" > delivery/release-notes.md
+          [[ "$J15_RELEASE_PUBLIC_KEY_HEX" =~ ^[a-f0-9]{64}$ && "$RELEASE_SEQUENCE" =~ ^[1-9][0-9]*$ ]]
+          delimiter=$(openssl rand -hex 32)
+          {
+            echo "notes<<$delimiter"
+            cat delivery/release-notes.md
+            echo "$delimiter"
+          } >> "$GITHUB_OUTPUT"
+          channel=stable
+          if [[ $TAG == *-beta.* ]]; then channel=beta; fi
+          echo "RELEASE_CHANNEL=$channel" >> "$GITHUB_ENV"
+          echo "RELEASE_VERSION=${TAG#v}" >> "$GITHUB_ENV"
+      - run: scripts/hosted-setup.sh release
+      - name: Package ARM64 release, host binaries and inventories
+        shell: bash
+        run: |
+          just release
+          J15_BUILD_COMMIT="$GITHUB_SHA" J15_BUILD_VERSION="$RELEASE_VERSION" cargo zigbuild --locked --release --workspace --target x86_64-unknown-linux-musl
+          base="$CARGO_TARGET_DIR/releases/j15-$RELEASE_VERSION-$RELEASE_CHANNEL"
+          cp "$base.unsigned.tar" "$base/manifest.json" delivery/
+          tar -czf delivery/host-x86_64-linux-musl.tar.gz -C "$CARGO_TARGET_DIR/x86_64-unknown-linux-musl/release" besenrein-service besenrein-supervisor besenrein-sim
+          just sbom
+          cp "$CARGO_TARGET_DIR"/public-inventory/*.cdx.json delivery/
+          (cd delivery && sha256sum -- * > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        id: upload
+        with:
+          name: unsigned-${{ github.ref_name }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          retention-days: 14
+  draft:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: release-draft
+    permissions: {contents: write}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.ref_name }}
+      ARTIFACT_URL: ${{ needs.build.outputs.artifact }}
+      CHANGE_NOTES: ${{ needs.build.outputs.notes }}
+    steps:
+      - name: Create or refresh draft notes
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)(-beta\.[0-9]+)?$ ]]
+          notes="$RUNNER_TEMP/release-notes.md"
+          printf '%s\n\n[Download the unsigned workflow artifact with checksums and SBOMs](%s).\n' "$CHANGE_NOTES" "$ARTIFACT_URL" > "$notes"
+          if draft=$(gh release view "$TAG" --json isDraft --jq '.isDraft'); then
+            [[ "$draft" == true ]] || { echo "Release is already public" >&2; exit 1; }
+            gh release edit "$TAG" --notes-file "$notes"
+          else
+            gh release create "$TAG" --verify-tag --draft --title "$TAG" --notes-file "$notes"
+          fi

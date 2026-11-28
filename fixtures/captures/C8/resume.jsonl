@@ -1,0 +1,9 @@
+{"ms":3620,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n48","frame_hex":"aa1bb800000000000004aa01a80000000000000000000000000000d6"}
+{"ms":8633,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n49","frame_hex":"aa1bb800000000000004aa01a80000000000000000000000000000d6"}
+{"ms":13671,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n50","frame_hex":"aa1bb800000000000004aa01a80000000000000000000000000000d6"}
+{"ms":14948,"direction":"to-firmware","topic":"device/DEVICE_ID/down","nonce":"n51","frame_hex":"aa0db800000000000003aa01018c"}
+{"ms":15020,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n51","frame_hex":"aa55b800000000000003aa0101120000000003007364006400000000010000000000000000000000000000000000020100000000000000000000000000000000000000000000000000000000000000000000000000f0"}
+{"ms":15070,"direction":"to-firmware","topic":"device/DEVICE_ID/down","nonce":"n52","frame_hex":"aa0eb800000000000002aa0101018b"}
+{"ms":15142,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n52","frame_hex":"aa0fb800000000000002aa010100018a"}
+{"ms":15144,"direction":"to-firmware","topic":"device/DEVICE_ID/down","nonce":"n53","frame_hex":"aa0db800000000000003aa01018c"}
+{"ms":15222,"direction":"from-firmware","topic":"device/DEVICE_ID/up","nonce":"n53","frame_hex":"aa55b800000000000003aa0101120000000003007364006400000000010000000000000000000000000000000000020100000000000000000000000000000000000000000000000000000000000000000000000000f0"}

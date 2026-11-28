@@ -1,0 +1,6 @@
+# The sender reuses these filenames while collecting. Commit reviewed runs in named directories.
+/room_start.jsonl
+/room_start.timeline.json
+/return_home.jsonl
+/return_home.timeline.json
+/MANIFEST.md

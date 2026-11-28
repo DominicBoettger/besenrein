@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Start, nicht erreichbar</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #0B0D11; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 20px 16px 0">
+
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.01em">J15</div>
+<div style="display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 14px; color: #9BA4B3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #6E7787; display: inline-block"></span>Reagiert nicht</div>
+</div>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 16px; background: #14171D; border: 1px solid #272C36; font-size: 12px; color: #9BA4B3"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FF7A66; display: inline-block"></span>keine Antwort</span>
+</div>
+
+<div role="alert" style="margin-top: 14px; padding: 14px; border-radius: 18px; background: #14171D; border: 1px solid #3A4150">
+<div style="font: 600 16px Inter, system-ui, sans-serif">Der Roboter antwortet nicht</div>
+<div style="font: 400 13px/1.45 Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 4px">Die Karte unten ist der letzte bekannte Stand und nicht aktuell. Steuern ist gesperrt, bis der Roboter wieder antwortet.</div>
+</div>
+
+<div style="position: relative; margin-top: 12px; border-radius: 22px; border: 1px solid #272C36; overflow: hidden">
+<dc-import name="MapScene" mode="stale" hint-size="100%,300px"></dc-import>
+<span style="position: absolute; left: 12px; top: 12px; display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 16px; background: #14171D; border: 1px solid #3A4150; font: 500 12px Inter, system-ui, sans-serif; color: #C7CDD8">Stand von 21:47, nicht aktuell</span>
+</div>
+
+<div style="margin-top: 12px; border-radius: 18px; background: #14171D; border: 1px solid #272C36; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4CC9A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+<span style="flex: 1; font: 500 14px Inter, system-ui, sans-serif">Netzwerk</span><span style="font: 400 13px Inter, system-ui, sans-serif; color: #9BA4B3">erreichbar</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border-top: 1px solid #272C36">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4CC9A6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+<span style="flex: 1; font: 500 14px Inter, system-ui, sans-serif">Valetudo</span><span style="font: 400 13px Inter, system-ui, sans-serif; color: #9BA4B3">läuft</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border-top: 1px solid #272C36">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7A66" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<span style="flex: 1; font: 500 14px Inter, system-ui, sans-serif">Roboter-Firmware</span><span style="font: 400 13px Inter, system-ui, sans-serif; color: #FFB3A6">antwortet nicht</span>
+</div>
+</div>
+
+<div style="display: flex; gap: 10px; margin-top: 12px">
+<button style="flex: 1; height: 52px; border-radius: 16px; border: 0; background: #F2A33A; color: #1A1204; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">Erneut verbinden</button>
+<button style="height: 52px; padding: 0 18px; border-radius: 16px; border: 1px solid #272C36; background: #14171D; color: #EDEFF4; font: 500 14px Inter, system-ui, sans-serif; cursor: pointer">Valetudo neu starten</button>
+</div>
+<div style="margin-top: 10px; font: 400 12px/1.45 Inter, system-ui, sans-serif; color: #9BA4B3">Hilft das nicht: Roboter am Gerät neu starten (Ein-Taste etwa 10 Sekunden halten).</div>
+
+<nav aria-label="Hauptmenü" style="margin: auto -16px 0; border-top: 1px solid #272C36; background: #0E1116; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 8px 8px 14px">
+<a href="Main.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 52px; color: #F2A33A; text-decoration: none; font: 600 12px Inter, system-ui, sans-serif"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h14V10"></path></svg>Start</a>
+<a href="Map.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 52px; color: #9BA4B3; text-decoration: none; font: 500 12px Inter, system-ui, sans-serif"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Karte</a>
+<a href="Schedule.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 52px; color: #9BA4B3; text-decoration: none; font: 500 12px Inter, system-ui, sans-serif"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Zeitplan</a>
+<a href="Settings.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 52px; color: #9BA4B3; text-decoration: none; font: 500 12px Inter, system-ui, sans-serif"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg>Einstellungen</a>
+</nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

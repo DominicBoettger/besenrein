@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Als Favorit speichern</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #06070A; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; justify-content: flex-end">
+
+<div role="dialog" aria-modal="true" aria-labelledby="fav-title" style="background: #14171D; border-top: 1px solid #272C36; border-radius: 26px 26px 0 0; padding: 10px 16px 24px">
+<div style="width: 40px; height: 4px; border-radius: 2px; background: #3A4150; margin: 0 auto 14px"></div>
+<div id="fav-title" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Als Favorit speichern</div>
+
+<div style="margin-top: 14px; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: #1B1F27; border: 1px solid #272C36">
+<span style="width: 40px; height: 40px; flex: none; border-radius: 12px; background: #2A2116; color: #F2A33A; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5" stroke-dasharray="3 2.5"></rect></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font: 600 14px Inter, system-ui, sans-serif">2 Zonen</span><span style="display: block; font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 2px">Zone 1 im Raum C (2×), Zone 2 in der Raum A (1×)</span></span>
+</div>
+
+<label for="save-name" style="display: block; margin-top: 16px; font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Name</label>
+<input id="save-name" type="text" value="Sofa und Esstisch" readonly style="width: 100%; height: 52px; margin-top: 8px; padding: 0 14px; border-radius: 14px; border: 1.5px solid #F2A33A; background: #0E1116; color: #EDEFF4; font: 500 16px Inter, system-ui, sans-serif">
+<div style="display: flex; justify-content: space-between; margin-top: 6px; font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3"><span>Der Name muss einmalig sein.</span><span>17 von 40 Zeichen</span></div>
+
+<div style="margin-top: 14px; border-radius: 16px; background: #1B1F27; border: 1px solid #272C36; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 4px 6px 14px">
+<div style="flex: 1; min-width: 0"><div style="font: 500 14px Inter, system-ui, sans-serif">Durchgänge mitspeichern</div><div style="font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 1px">Sonst gilt beim Start jeweils 1×</div></div>
+<button role="switch" aria-checked="true" aria-label="Durchgänge mitspeichern" style="flex: none; width: 56px; height: 44px; border: 0; background: transparent; padding: 0; display: flex; align-items: center; justify-content: flex-end; cursor: pointer"><span style="position: relative; display: block; width: 52px; height: 32px; border-radius: 16px; background: #F2A33A"><span style="position: absolute; top: 3px; left: 23px; width: 26px; height: 26px; border-radius: 50%; background: #1A1204"></span></span></button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 4px 6px 14px; border-top: 1px solid #272C36">
+<div style="flex: 1; min-width: 0"><div style="font: 500 14px Inter, system-ui, sans-serif">In Home Assistant als Taste</div><div style="font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 1px">Für Automationen und Sprachbefehle</div></div>
+<button role="switch" aria-checked="true" aria-label="In Home Assistant als Taste anbieten" style="flex: none; width: 56px; height: 44px; border: 0; background: transparent; padding: 0; display: flex; align-items: center; justify-content: flex-end; cursor: pointer"><span style="position: relative; display: block; width: 52px; height: 32px; border-radius: 16px; background: #F2A33A"><span style="position: absolute; top: 3px; left: 23px; width: 26px; height: 26px; border-radius: 50%; background: #1A1204"></span></span></button>
+</div>
+</div>
+
+<div style="display: flex; gap: 10px; margin-top: 18px">
+<a href="ZoneDraw.dc.html" style="flex: 1; display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 16px; border: 1px solid #272C36; background: #1B1F27; color: #EDEFF4; font: 500 15px Inter, system-ui, sans-serif; text-decoration: none">Abbrechen</a>
+<a href="Favorites.dc.html" style="flex: 1; display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 16px; background: #F2A33A; color: #1A1204; font: 600 15px Inter, system-ui, sans-serif; text-decoration: none">Speichern</a>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "source": "C7 idle trace, V6.65.529, Valetudo 2026.02.0. Only interpreted fields and relative timing are included.",
+  "status": {
+    "payloadLength": 75,
+    "battery": 100,
+    "work": 18,
+    "station": 8,
+    "stationError": 0,
+    "mop": 1,
+    "fan": 3,
+    "water": 115,
+    "mode": 0
+  },
+  "carpetReply": [2, 4],
+  "frames": [
+    [0, "reply", 1, 1],
+    [39, "request", 2, 1],
+    [111, "reply", 2, 1],
+    [131, "request", 3, 1],
+    [210, "reply", 3, 1],
+    [223, "request", 4, 171],
+    [296, "reply", 4, 171],
+    [309, "request", 5, 1],
+    [1050, "reply", 5, 1],
+    [1118, "request", 6, 171],
+    [1210, "reply", 6, 171],
+    [16970, "report", 7, 1]
+  ]
+}

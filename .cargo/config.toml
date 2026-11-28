@@ -1,0 +1,5 @@
+# Compile the embedded allocator with small resident pages, including on updates
+# launched by an older supervisor. Cargo preserves caller-supplied CFLAGS.
+# Let the kernel reuse released virtual addresses to keep the allocator page map compact.
+[env]
+CFLAGS = "-DMI_NO_ALIGNED_HINT=1 -DMI_DEFAULT_DISALLOW_ARENA_ALLOC=1 -DMI_DEFAULT_ARENA_EAGER_COMMIT=0 -DMI_DEFAULT_ALLOW_THP=0"

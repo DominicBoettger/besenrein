@@ -1,0 +1,61 @@
+[
+  {
+    "s": 0,
+    "http": 200,
+    "resp": "OK"
+  },
+  {
+    "s": 6.1,
+    "state": {
+      "dock": "cleaning",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 13.4,
+    "state": {
+      "dock": "cleaning",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 20.8,
+    "state": {
+      "dock": "cleaning",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 28.0,
+    "state": {
+      "dock": "cleaning",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 35.2,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "error",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 42.5,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "error",
+      "flag": "none"
+    }
+  }
+]

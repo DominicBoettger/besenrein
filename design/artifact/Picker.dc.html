@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Auswahlsheet</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #06070A; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; justify-content: flex-end">
+
+<div style="background: #14171D; border-top: 1px solid #272C36; border-radius: 26px 26px 0 0; padding: 10px 16px 24px">
+<div style="width: 40px; height: 4px; border-radius: 2px; background: #3A4150; margin: 0 auto 14px"></div>
+<div role="radiogroup" aria-label="Waschintensität">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Waschintensität</div>
+<div style="margin-top: 6px; font: 400 13px/1.45 Inter, system-ui, sans-serif; color: #9BA4B3">Höhere Stufen bedeuten mehr Wasser und längere Waschzyklen.</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 16px">
+<button role="radio" aria-checked="false" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 14px; border-radius: 16px; border: 1px solid #272C36; background: #1B1F27; color: #EDEFF4; text-align: left; font: 500 16px Inter, system-ui, sans-serif; cursor: pointer"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid #4A5262; flex: none"></span>Niedrig</button>
+<button role="radio" aria-checked="true" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 14px; border-radius: 16px; border: 1.5px solid #F2A33A; background: #2A2116; color: #FFD9A0; text-align: left; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer"><span style="position: relative; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #F2A33A; flex: none"><span style="position: absolute; top: 4px; left: 4px; width: 10px; height: 10px; border-radius: 50%; background: #F2A33A"></span></span>Mittel</button>
+<button role="radio" aria-checked="false" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 14px; border-radius: 16px; border: 1px solid #272C36; background: #1B1F27; color: #EDEFF4; text-align: left; font: 500 16px Inter, system-ui, sans-serif; cursor: pointer"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid #4A5262; flex: none"></span>Hoch</button>
+</div>
+
+<div style="margin-top: 18px; font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3">Gesperrte Option (Beispiel)</div>
+<div role="radio" aria-checked="false" aria-disabled="true" style="display: flex; align-items: center; gap: 12px; min-height: 56px; margin-top: 8px; padding: 6px 14px; border-radius: 16px; border: 1px dashed #3A4150; background: #101319; color: #8892A2">
+<span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid #3A4150; flex: none"></span>
+<span style="flex: 1"><span style="display: block; font: 500 15px Inter, system-ui, sans-serif">Flecken erkennen</span><span style="display: block; font: 400 12px Inter, system-ui, sans-serif; margin-top: 1px">Gesperrt, solange Haustiere erkennen an ist</span></span>
+</div>
+</div>
+
+<button style="width: 100%; margin-top: 20px; height: 56px; border-radius: 18px; border: 0; background: #F2A33A; color: #1A1204; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer">Fertig</button>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

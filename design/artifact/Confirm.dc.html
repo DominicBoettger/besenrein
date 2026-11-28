@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Bestätigung bei Gefahr</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #06070A; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; display: flex; align-items: center; justify-content: center; padding: 20px">
+
+<div role="dialog" aria-modal="true" aria-labelledby="confirm-title" style="width: 100%; padding: 20px; border-radius: 24px; background: #14171D; border: 1px solid #5A2E27">
+<div style="width: 44px; height: 44px; border-radius: 14px; background: #2B1A17; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF9A8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"></path><path d="M12 10v5M12 18h.01"></path></svg>
+</div>
+<div id="confirm-title" style="margin-top: 14px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Klippensensoren ausschalten?</div>
+<div style="margin-top: 8px; font: 400 14px/1.5 Inter, system-ui, sans-serif; color: #C7CDD8">Der Roboter kann dann Treppen hinunterstürzen und sich dabei zerstören.</div>
+
+<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; margin-top: 14px; padding: 4px 12px; border-radius: 14px; background: #1B1F27; border: 1px solid #272C36; font: 500 14px Inter, system-ui, sans-serif; cursor: pointer">
+<input type="checkbox" style="width: 22px; height: 22px; accent-color: #F2A33A; flex: none">Ich habe das verstanden
+</label>
+
+<div style="display: flex; gap: 10px; margin-top: 18px">
+<button style="flex: 1; height: 52px; border-radius: 16px; border: 1px solid #272C36; background: #1B1F27; color: #EDEFF4; font: 500 15px Inter, system-ui, sans-serif; cursor: pointer">Abbrechen</button>
+<button disabled aria-disabled="true" style="flex: 1; height: 52px; border-radius: 16px; border: 0; background: #3A2220; color: #8F6A64; font: 600 15px Inter, system-ui, sans-serif; cursor: not-allowed">Ausschalten</button>
+</div>
+<div style="margin-top: 12px; font: 400 12px/1.45 Inter, system-ui, sans-serif; color: #9BA4B3">Dasselbe Muster gilt für „Karte zurücksetzen“ und „Neue Karte erstellen“, jeweils mit eigenem Text.</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

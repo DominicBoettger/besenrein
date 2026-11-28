@@ -1,0 +1,3 @@
+#!/bin/sh
+# The test rig creates a symlink per command and puts its response beside it.
+. "$0.response"

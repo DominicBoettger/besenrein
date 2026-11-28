@@ -1,0 +1,286 @@
+[
+ {
+  "s": 0,
+  "http": 200,
+  "resp": "OK"
+ },
+ {
+  "s": 5.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 10.4,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 16.0,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 21.1,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 26.8,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 31.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 37.7,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 42.8,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 48.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 53.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 59.6,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 64.7,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 70.4,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 75.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 81.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 86.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 92.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 98.1,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 103.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 109.1,
+  "state": {
+   "dock": "cleaning",
+   "battery": 96,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 114.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 119.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 125.0,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 130.7,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 135.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 141.6,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 146.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 152.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 157.6,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 163.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 95,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 168.4,
+  "state": {
+   "dock": "idle",
+   "battery": 95,
+   "status": "cleaning",
+   "flag": "none"
+  }
+ }
+]

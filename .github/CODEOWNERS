@@ -1,0 +1,6 @@
+/.github/                  @DominicBoettger
+/scripts/                  @DominicBoettger
+/justfile                  @DominicBoettger
+/install.sh                @DominicBoettger
+/crates/supervisor/        @DominicBoettger
+/docs/RELEASING.md         @DominicBoettger

@@ -1,0 +1,158 @@
+.savedPanel,
+.savedForm {
+  display: grid;
+  gap: 12px;
+  max-width: 700px;
+  margin-inline: auto;
+}
+.savedEmpty,
+.savedForm,
+.savedRecord {
+  padding: 16px;
+  border: 1px solid var(--line);
+  background: #14171d;
+  border-radius: 16px;
+}
+.savedEmpty {
+  text-align: center;
+}
+.savedEmpty span,
+.savedIcon {
+  color: var(--accent);
+  font-size: 24px;
+}
+.savedEmpty p,
+.savedPanel > p,
+.savedRecord p {
+  font-size: 14px;
+  line-height: 1.45;
+}
+.savedRecord h2,
+.savedForm h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.savedIcon {
+  display: grid;
+  place-items: center;
+  background: #2a2116;
+  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+}
+.savedHeading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+}
+.savedHeading h2 {
+  overflow-wrap: anywhere;
+}
+.savedHeading button {
+  width: 44px;
+}
+.savedForm .dayGroup {
+  display: flex;
+  gap: 4px;
+  padding: 8px;
+}
+.dayGroup label {
+  display: grid;
+  justify-items: center;
+  font-size: 13px;
+  flex: 1;
+}
+.savedForm label {
+  font-size: 14px;
+}
+.savedForm input:not([type="checkbox"]) {
+  max-width: 100%;
+}
+.savedShade {
+  position: fixed;
+  inset: 0;
+  background: #06080bf2;
+  z-index: 4;
+}
+.savedSheet {
+  position: fixed;
+  inset: auto 0 0;
+  max-width: 540px;
+  max-height: 88dvh;
+  overflow: auto;
+  margin: auto;
+  background: #14171d;
+  border: 1px solid var(--line);
+  border-radius: 20px 20px 0 0;
+  z-index: 5;
+  padding: 10px 16px max(18px, env(safe-area-inset-bottom));
+}
+.savedSheet::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 4px;
+  border-radius: 8px;
+  background: #3b424d;
+  margin: 0 auto 16px;
+}
+.savedSheet .savedForm {
+  border: 0;
+  padding: 0;
+}
+.savedSheet .savedForm > label:not(.savedSwitch) {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.savedForm details summary {
+  min-height: 44px;
+  padding: 12px 0;
+  cursor: pointer;
+}
+.savedForm .savedSwitch {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  background: #191e24;
+  padding: 10px;
+  border-radius: 12px;
+}
+.savedSwitch input {
+  appearance: none;
+  width: 40px !important;
+  height: 24px !important;
+  border: 0;
+  padding: 3px;
+  border-radius: 24px;
+  background: #3b424d;
+  cursor: pointer;
+}
+.savedSwitch input::before {
+  content: "";
+  display: block;
+  background: #edeff4;
+  height: 18px;
+  width: 18px;
+  border-radius: 100%;
+}
+.savedSwitch input:checked {
+  background: var(--accent);
+}
+.savedSwitch input:checked::before {
+  background: #1a1204;
+  transform: translateX(16px);
+}
+.savedSheet .row button {
+  flex: 1;
+}
+.savedSummary {
+  padding: 12px;
+  background: #1b1f27;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+}
+.savedSummary small {
+  display: block;
+}

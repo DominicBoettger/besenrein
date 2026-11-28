@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>J15 – Allgemein, Ton, Karte</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0} *,*::before,*::after{box-sizing:border-box} a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #F2A33A;outline-offset:2px}</style>
+</helmet>
+<div style="width: 390px; height: 960px; box-sizing: border-box; background: #0B0D11; color: #EDEFF4; font-family: Inter, system-ui, sans-serif; padding: 16px 12px 0">
+
+<div style="display: flex; align-items: center; gap: 10px">
+<a href="Settings.dc.html" aria-label="Zurück" style="width: 44px; height: 44px; border-radius: 14px; border: 1px solid #272C36; background: #14171D; color: #EDEFF4; display: flex; align-items: center; justify-content: center; text-decoration: none; flex: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+</a>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Allgemein</div>
+</div>
+
+<div style="font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3; margin: 14px 4px 8px">Nicht stören</div>
+<div style="border-radius: 20px; background: #14171D; border: 1px solid #272C36; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 4px 4px 4px 14px">
+<div style="flex: 1; min-width: 0"><div style="font: 500 15px Inter, system-ui, sans-serif">Ruhezeit</div><div style="font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 1px">Kein Ton und keine automatischen Fahrten</div></div>
+<button role="switch" aria-checked="true" aria-label="Ruhezeit" style="flex: none; width: 56px; height: 44px; border: 0; background: transparent; padding: 0; display: flex; align-items: center; justify-content: flex-end; cursor: pointer"><span style="position: relative; display: block; width: 52px; height: 32px; border-radius: 16px; background: #F2A33A"><span style="position: absolute; top: 3px; left: 23px; width: 26px; height: 26px; border-radius: 50%; background: #1A1204"></span></span></button>
+</div>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Beginn</span><span style="font: 600 15px 'Space Grotesk', sans-serif">22:00</span></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Ende</span><span style="font: 600 15px 'Space Grotesk', sans-serif">08:00</span></button>
+</div>
+
+<div style="font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3; margin: 18px 4px 8px">Ton und Sicherheit</div>
+<div style="border-radius: 20px; background: #14171D; border: 1px solid #272C36; overflow: hidden">
+<div style="padding: 10px 14px 12px">
+<div style="display: flex; align-items: baseline; justify-content: space-between"><span style="font: 500 15px Inter, system-ui, sans-serif">Lautstärke</span><span style="font: 600 15px 'Space Grotesk', sans-serif">100 %</span></div>
+<input type="range" min="0" max="100" value="100" aria-label="Lautstärke" style="display: block; width: 100%; height: 32px; margin: 4px 0 0; accent-color: #F2A33A" readonly>
+</div>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: #F2A33A; text-align: left; font: 500 15px Inter, system-ui, sans-serif; cursor: pointer">Testton abspielen</button>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 4px 4px 4px 14px; border-top: 1px solid #272C36">
+<div style="flex: 1; min-width: 0"><div style="font: 500 15px Inter, system-ui, sans-serif">Kindersicherung</div><div style="font: 400 12px Inter, system-ui, sans-serif; color: #9BA4B3; margin-top: 1px">Sperrt die Tasten am Roboter</div></div>
+<button role="switch" aria-checked="false" aria-label="Kindersicherung" style="flex: none; width: 56px; height: 44px; border: 0; background: transparent; padding: 0; display: flex; align-items: center; justify-content: flex-end; cursor: pointer"><span style="position: relative; display: block; width: 52px; height: 32px; border-radius: 16px; background: #3A4150"><span style="position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #EDEFF4"></span></span></button>
+</div>
+</div>
+
+<div style="font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3; margin: 18px 4px 8px">WLAN</div>
+<div style="border-radius: 20px; background: #14171D; border: 1px solid #272C36; overflow: hidden">
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 4px 14px; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Netzwerk und Signal</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Netzwerke suchen</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+
+<div style="font: 600 12px Inter, system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA4B3; margin: 18px 4px 8px">Karte und Räume</div>
+<div style="border-radius: 20px; background: #14171D; border: 1px solid #272C36; overflow: hidden">
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Roboter finden</span><span style="font: 500 14px Inter, system-ui, sans-serif; color: #F2A33A">Piepen</span></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Räume umbenennen und bearbeiten</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Bodenart je Raum</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Sperrzonen und virtuelle Wände</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #272C36; background: transparent; color: inherit; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Neue Karte erstellen</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E7787" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 14px; border: 0; border-top: 1px solid #5A2E27; background: #1E1514; color: #FFB3A6; text-align: left; cursor: pointer"><span style="flex: 1; font: 500 15px Inter, system-ui, sans-serif">Karte zurücksetzen</span><span style="font: 400 12px Inter, system-ui, sans-serif; color: #E7A396">mit Bestätigung</span></button>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

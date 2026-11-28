@@ -1,0 +1,43 @@
+[
+  {
+    "s": 0,
+    "http": 400,
+    "resp": "{\"message\":\"Request payload is invalid.\",\"error\":[{\"keyword\":\"enum\",\"dataPath\":\".action\",\"schemaPath\":\"#/properties/action/enum\",\"params\":{\"allowedValues\":[\"start\",\"stop\"]},\"message\":\"should be equal "
+  },
+  {
+    "s": 6.0,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 13.2,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 20.3,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  },
+  {
+    "s": 27.3,
+    "state": {
+      "dock": "idle",
+      "battery": 97,
+      "status": "docked",
+      "flag": "none"
+    }
+  }
+]

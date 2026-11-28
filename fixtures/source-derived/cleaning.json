@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "poll": 1,
+      "work_status": 2,
+      "battery": 83
+    },
+    {
+      "poll": 3,
+      "work_status": 5,
+      "battery": 82
+    }
+  ],
+  "map_record": "info_map 1 0 0 3 3 eJxblQwEjIzJyUxMIFYyACwhBPI=",
+  "track_record": "eJxjYGBg4ExgYGRgYkgBYiAJAAi9ATk=",
+  "semantic_record": "eJzjsuFglGLhYBJgUmJQ4iuuzCvJSC3JTNYtzshP9VLgiBWS0S8tTi1KSSxJ1E/MzMxNL9ZPrUjMLchJ1csqSAcA2L4SSw=="
+}

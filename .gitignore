@@ -1,0 +1,33 @@
+# build output
+/target/
+**/target/
+
+# reference clone and local tool state
+/reference/valetudo/
+*.log
+
+# never commit secrets
+.env
+.env.*
+*.pem
+*.key
+id_*
+secrets/
+.secrets/
+
+# editors, OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local session tools
+.herdr/
+
+# Private observation intake and local mission notes
+/analysis/
+/PROMPT-*.md
+/private/
+*.denylist
+
+# The owner's public release verification key is public and is the install trust anchor.
+!release-public.pem

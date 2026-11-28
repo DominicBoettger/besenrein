@@ -1,0 +1,40 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-11-21T12:45:00Z" },
+  "title": "J15 UI",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 390, "h": 844, "title": "Start, Reinigung läuft" },
+    "StateIdle.dc.html": { "x": 470, "y": 0, "w": 390, "h": 844, "title": "Start, Roboter ruht" },
+    "StateError.dc.html": { "x": 940, "y": 0, "w": 390, "h": 844, "title": "Start, Fehler" },
+    "StateOffline.dc.html": { "x": 1410, "y": 0, "w": 390, "h": 844, "title": "Start, reagiert nicht" },
+    "Map.dc.html": { "x": 0, "y": 964, "w": 390, "h": 844, "title": "Karte, läuft (2.5D)" },
+    "MapSelect.dc.html": { "x": 470, "y": 964, "w": 390, "h": 844, "title": "Räume wählen (2D)" },
+    "Schedule.dc.html": { "x": 940, "y": 964, "w": 390, "h": 844, "title": "Zeitplan" },
+    "MapScene.dc.html": { "x": 1410, "y": 964, "w": 420, "h": 348, "title": "Baustein Karte 2.5D" },
+    "MapFlat.dc.html": { "x": 1410, "y": 1444, "w": 280, "h": 360, "title": "Baustein Karte 2D" },
+    "Desktop.dc.html": { "x": 0, "y": 1928, "w": 1440, "h": 1040, "title": "Desktop", "expand": "fill" },
+    "Tokens.dc.html": { "x": 1520, "y": 1954, "w": 1000, "h": 760, "title": "Design-Tokens" },
+    "Settings.dc.html": { "x": 0, "y": 3088, "w": 390, "h": 844, "title": "Einstellungen" },
+    "SetClean.dc.html": { "x": 470, "y": 3088, "w": 390, "h": 844, "title": "Reinigung" },
+    "SetSense.dc.html": { "x": 940, "y": 3088, "w": 390, "h": 844, "title": "Teppich und Hindernisse" },
+    "SetGeneral.dc.html": { "x": 1410, "y": 3088, "w": 390, "h": 960, "title": "Allgemein, Ton, Karte" },
+    "SetStation.dc.html": { "x": 0, "y": 4168, "w": 390, "h": 960, "title": "Station und Mopp" },
+    "Picker.dc.html": { "x": 470, "y": 4168, "w": 390, "h": 844, "title": "Auswahlsheet" },
+    "Confirm.dc.html": { "x": 940, "y": 4168, "w": 390, "h": 844, "title": "Bestätigung bei Gefahr" },
+    "Catalog.dc.html": { "x": 1410, "y": 4168, "w": 1100, "h": 920, "title": "Funktionskatalog Midea J15" },
+    "ZoneDraw.dc.html": { "x": 0, "y": 5248, "w": 390, "h": 900, "title": "Zonen zeichnen (2D)" },
+    "Favorites.dc.html": { "x": 470, "y": 5248, "w": 390, "h": 844, "title": "Favoriten" },
+    "FavoriteSave.dc.html": { "x": 940, "y": 5248, "w": 390, "h": 844, "title": "Als Favorit speichern" }
+  },
+  "order": ["FavoriteSave.dc.html", "Favorites.dc.html", "ZoneDraw.dc.html", "Catalog.dc.html", "Confirm.dc.html", "Picker.dc.html", "SetStation.dc.html", "SetGeneral.dc.html", "SetSense.dc.html", "SetClean.dc.html", "Settings.dc.html", "Tokens.dc.html", "Desktop.dc.html", "MapFlat.dc.html", "MapScene.dc.html", "Schedule.dc.html", "MapSelect.dc.html", "Map.dc.html", "StateOffline.dc.html", "StateError.dc.html", "StateIdle.dc.html", "Main.dc.html"],
+  "notes": {
+    "t1": { "x": 0, "y": -300, "text": "J15 · Oberfläche und Karte", "kind": "title1", "maxW": 1800 },
+    "s1": { "x": 1900, "y": 0, "w": 320, "fill": "teal", "text": "Annahmen: Handy zuerst, dunkel, warmer Akzent (Amber). Die 2.5D-Karte entsteht aus der vorhandenen 2D-Karte: Wände sind nur extrudiert, die Höhe ist angenommen, nicht gemessen. Alle Zahlen sind Beispielwerte, außer Akku 83 %, Hindernisse Schuhe und Kabel und die Meldung Frischwassertank leer." },
+    "s2": { "x": 1900, "y": 3088, "w": 320, "fill": "teal", "text": "Die Einstellungen stammen aus dem echten Roboter: 40 Funktionen und 14 Zusatzoptionen, mit den aktuellen Werten. Wo die Auswahlliste noch fehlt (z. B. Wischtemperatur, Trockenzeit, Reinigungsroute), zeigt die App einen Ladebalken und liest die Liste zur Laufzeit vom Roboter." },
+    "s3": { "x": 1900, "y": 1000, "w": 320, "fill": "orange", "text": "UX-Prüfung eingearbeitet: eigene Zustände (ruht, läuft, Fehler, reagiert nicht), klare Trennung von Auswahl (2D) und Verlauf (2.5D), Kindersicherung auf der Startseite, Bestätigung bei Gefahr, Fehler oben, Menü bei Handybreite kompakt." },
+    "s4": { "x": 1400, "y": 5248, "w": 340, "fill": "teal", "text": "Zonen und Favoriten: Neben Räumen lassen sich Zonen (Rechtecke) wie im bestehenden Valetudo aufziehen, mit Durchgängen je Zone. Jede Auswahl aus Räumen oder Zonen kann als benannter Favorit gespeichert werden. Favoriten liegen auf dem Roboter und erscheinen in Home Assistant als Taste. Namen und Zonen sind Beispiele. Die Zonenzahl und die Durchgänge pro Zone legt der Roboter fest (Phase 0 liest die Grenzen)." }
+  },
+  "designSystems": []
+}

@@ -1,0 +1,38 @@
+[package]
+license.workspace = true
+name = "besenrein-driver-j15"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+ring = "0.17"
+rustix = {version="1",features=["param","fs","process"]}
+bytes = "1"
+mqttbytes = "0.6"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+tokio = { version = "1", features = ["net","io-util","fs","rt","time","sync","macros","process"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring","tls12"] }
+rcgen = { version = "0.14", features = ["x509-parser"] }
+uuid = { version = "1", features = ["v4", "v5"] }
+httparse = "1"
+prost = "0.14"
+pkcs8 = { version = "0.10", features = ["alloc"] }
+pkcs1 = { version = "0.7", features = ["pkcs8"] }
+flate2 = "1"
+base64 = "0.22"
+
+jiff = { version="0.2",default-features=false,features=["std","tz-system","tzdb-zoneinfo"] }
+axum = { version = "0.8", default-features = false, features = ["json", "tokio", "http1"] }
+async-stream = "0.3"
+tokio-util = { version = "0.7", features = ["io"] }
+time = { version = "0.3", features = ["formatting"] }
+sha2 = "0.10"
+besenrein-driver = { path = "../driver" }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["test-util"] }
+proptest = "1"

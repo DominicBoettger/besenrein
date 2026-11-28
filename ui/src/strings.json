@@ -1,0 +1,1443 @@
+{
+  "stateRetry": ["Zustand unbekannt · neuer Versuch läuft", "Unknown state · retrying"],
+  "brand": [
+    "Saugroboter",
+    "Robot vacuum"
+  ],
+  "home": [
+    "Start",
+    "Home"
+  ],
+  "map": [
+    "Karte",
+    "Map"
+  ],
+  "schedule": [
+    "Zeitplan",
+    "Schedule"
+  ],
+  "settings": [
+    "Einstellungen",
+    "Settings"
+  ],
+  "overview": [
+    "Übersicht",
+    "Overview"
+  ],
+  "rooms": [
+    "Räume",
+    "Rooms"
+  ],
+  "zones": [
+    "Zonen",
+    "Zones"
+  ],
+  "favorites": [
+    "Favoriten",
+    "Favorites"
+  ],
+  "choose": [
+    "Räume wählen",
+    "Choose rooms"
+  ],
+  "job": [
+    "Reinigung",
+    "Cleaning"
+  ],
+  "status": [
+    "Roboterstatus",
+    "Robot status"
+  ],
+  "empty": [
+    "Keine Einträge",
+    "No entries"
+  ],
+  "cleaning": [
+    "Reinigung läuft",
+    "Cleaning in progress"
+  ],
+  "paused": [
+    "Pausiert",
+    "Paused"
+  ],
+  "idle": [
+    "Bereit",
+    "Ready"
+  ],
+  "docked": [
+    "An der Station",
+    "Docked"
+  ],
+  "returning": [
+    "Rückkehr zur Station",
+    "Returning to dock"
+  ],
+  "error": [
+    "Störung",
+    "Error"
+  ],
+  "tank": [
+    "Frischwassertank leer",
+    "Clean water tank empty"
+  ],
+  "offline": [
+    "Webdienst nicht erreichbar",
+    "Service offline"
+  ],
+  "stale": [
+    "Roboter antwortet nicht",
+    "Robot not responding"
+  ],
+  "last": [
+    "Letzter Stand",
+    "Last updated"
+  ],
+  "start": [
+    "Starten",
+    "Start"
+  ],
+  "pause": [
+    "Pause",
+    "Pause"
+  ],
+  "resume": [
+    "Fortsetzen",
+    "Resume"
+  ],
+  "stop": [
+    "Stoppen",
+    "Stop"
+  ],
+  "station": [
+    "Station",
+    "Dock"
+  ],
+  "battery": [
+    "Akku",
+    "Battery"
+  ],
+  "passes": [
+    "Durchgänge",
+    "Passes"
+  ],
+  "save": [
+    "Speichern",
+    "Save"
+  ],
+  "saveFav": [
+    "Als Favorit speichern",
+    "Save as favorite"
+  ],
+  "name": [
+    "Name",
+    "Name"
+  ],
+  "ha": [
+    "Home-Assistant-Schaltfläche",
+    "Home Assistant button"
+  ],
+  "remove": [
+    "Löschen",
+    "Delete"
+  ],
+  "rename": [
+    "Umbenennen",
+    "Rename"
+  ],
+  "review": [
+    "Prüfen",
+    "Review"
+  ],
+  "job_active": [
+    "Auftrag läuft bereits",
+    "Job already running"
+  ],
+  "missing_room": [
+    "Raum fehlt",
+    "Room missing"
+  ],
+  "map_changed": [
+    "Karte geändert",
+    "Map changed"
+  ],
+  "unavailable": [
+    "Nicht verfügbar",
+    "Unavailable"
+  ],
+  "close": [
+    "Schließen",
+    "Close"
+  ],
+  "confirm": [
+    "Bestätigen",
+    "Confirm"
+  ],
+  "danger": [
+    "Aktion bestätigen",
+    "Confirm action"
+  ],
+  "language": [
+    "Sprache",
+    "Language"
+  ],
+  "de": [
+    "Deutsch",
+    "German"
+  ],
+  "en": [
+    "Englisch",
+    "English"
+  ],
+  "new": [
+    "Hinzufügen",
+    "Add"
+  ],
+  "zone": [
+    "Zone",
+    "Zone"
+  ],
+  "room": [
+    "Raum",
+    "Room"
+  ],
+  "flat": [
+    "2D",
+    "2D"
+  ],
+  "perspective": [
+    "2,5D",
+    "2.5D"
+  ],
+  "zoomIn": [
+    "Vergrößern",
+    "Zoom in"
+  ],
+  "zoomOut": [
+    "Verkleinern",
+    "Zoom out"
+  ],
+  "reset": [
+    "Zurücksetzen",
+    "Reset"
+  ],
+  "pan": [
+    "Verschieben",
+    "Pan"
+  ],
+  "draw": [
+    "Rechteck auf der Karte ziehen",
+    "Drag a rectangle on the map"
+  ],
+  "busy": [
+    "Aktion nicht möglich. Auswahl und Roboterstatus prüfen.",
+    "Action unavailable. Check selection and robot status."
+  ],
+  "failed": [
+    "Anfrage fehlgeschlagen",
+    "Request failed"
+  ],
+  "general": [
+    "Allgemein",
+    "General"
+  ],
+  "sensors": [
+    "Teppich und Hindernisse",
+    "Carpet and obstacles"
+  ],
+  "system": [
+    "System",
+    "System"
+  ],
+  "events": [
+    "Ereignisse",
+    "Events"
+  ],
+  "logs": [
+    "Protokoll",
+    "Logs"
+  ],
+  "version": [
+    "Version",
+    "Version"
+  ],
+  "diagnostics": [
+    "Diagnose",
+    "Diagnostics"
+  ],
+  "time": [
+    "Uhrzeit",
+    "Time"
+  ],
+  "enabled": [
+    "Aktiv",
+    "Enabled"
+  ],
+  "from": [
+    "Von",
+    "From"
+  ],
+  "to": [
+    "Bis",
+    "To"
+  ],
+  "days": [
+    "Wochentage",
+    "Weekdays"
+  ],
+  "week": [
+    "So Mo Di Mi Do Fr Sa",
+    "Su Mo Tu We Th Fr Sa"
+  ],
+  "sound": [
+    "Ton abspielen",
+    "Play sound"
+  ],
+  "locate": [
+    "Roboter finden",
+    "Locate robot"
+  ],
+  "wifi": [
+    "WLAN",
+    "Wi-Fi"
+  ],
+  "password": [
+    "Passwort",
+    "Password"
+  ],
+  "apply": [
+    "Anwenden",
+    "Apply"
+  ],
+  "update": [
+    "Aktualisierung",
+    "Update"
+  ],
+  "back": [
+    "Zurück",
+    "Back"
+  ],
+  "current": [
+    "Aktuell",
+    "Current"
+  ],
+  "edit": [
+    "Bearbeiten",
+    "Edit"
+  ],
+  "join": [
+    "Räume verbinden",
+    "Join rooms"
+  ],
+  "split": [
+    "Raum teilen",
+    "Split room"
+  ],
+  "material": [
+    "Bodenmaterial",
+    "Floor material"
+  ],
+  "obstacle": [
+    "Hindernis",
+    "Obstacle"
+  ],
+  "dock": [
+    "Ladestation",
+    "Dock"
+  ],
+  "lock": [
+    "Kindersicherung",
+    "Child lock"
+  ],
+  "level": [
+    "Stufe",
+    "Level"
+  ],
+  "emptyFav": [
+    "Noch keine Favoriten",
+    "No favorites yet"
+  ],
+  "emptyTimers": [
+    "Kein Zeitplan eingerichtet",
+    "No schedules yet"
+  ],
+  "run": [
+    "Jetzt starten",
+    "Run now"
+  ],
+  "active": [
+    "Aktiv",
+    "Active"
+  ],
+  "limit": [
+    "Zonenlimit erreicht",
+    "Zone limit reached"
+  ],
+  "read": [
+    "Anzeigen",
+    "View"
+  ],
+  "ready": [
+    "Bereit",
+    "Ready"
+  ],
+  "x1": [
+    "X₁",
+    "X₁"
+  ],
+  "x2": [
+    "X₂",
+    "X₂"
+  ],
+  "y1": [
+    "Y₁",
+    "Y₁"
+  ],
+  "y2": [
+    "Y₂",
+    "Y₂"
+  ],
+  "loading": [
+    "Wird geladen …",
+    "Loading…"
+  ],
+  "running": [
+    "Reinigung läuft",
+    "Cleaning in progress"
+  ],
+  "restrict": [
+    "Sperrbereiche",
+    "Restrictions"
+  ],
+  "path": [
+    "Fahrweg",
+    "Path"
+  ],
+  "mapedit": [
+    "Karte bearbeiten",
+    "Edit map"
+  ],
+  "reviewMsg": [
+    "Auswahl anhand der aktuellen Karte bestätigen",
+    "Confirm selection against the current map"
+  ],
+  "action": [
+    "Aktion",
+    "Action"
+  ],
+  "info": [
+    "Information",
+    "Information"
+  ],
+  "preset": [
+    "Voreinstellung",
+    "Preset"
+  ],
+  "WifiConfigurationCapability": [
+    "WLAN einrichten",
+    "Wifi Configuration"
+  ],
+  "CurrentStatisticsCapability": [
+    "Statistik",
+    "Current Statistics"
+  ],
+  "SpeakerTestCapability": [
+    "Lautsprechertest",
+    "Speaker Test"
+  ],
+  "FanSpeedControlCapability": [
+    "Saugkraft",
+    "Fan Speed"
+  ],
+  "OperationModeControlCapability": [
+    "Reinigungsmodus",
+    "Operation Mode"
+  ],
+  "WaterUsageControlCapability": [
+    "Wassermenge",
+    "Water Usage"
+  ],
+  "LocateCapability": [
+    "Roboter orten",
+    "Locate"
+  ],
+  "BasicControlCapability": [
+    "Bedienung",
+    "Basic"
+  ],
+  "DoNotDisturbCapability": [
+    "Nicht stören",
+    "Do Not Disturb"
+  ],
+  "SpeakerVolumeControlCapability": [
+    "Lautstärke",
+    "Speaker Volume"
+  ],
+  "MapResetCapability": [
+    "Karte zurücksetzen",
+    "Map Reset"
+  ],
+  "MappingPassCapability": [
+    "Neue Karte",
+    "Mapping Pass"
+  ],
+  "MapSegmentEditCapability": [
+    "Räume teilen und verbinden",
+    "Map Segment Edit"
+  ],
+  "MapSegmentationCapability": [
+    "Raumauswahl",
+    "Map Segmentation"
+  ],
+  "ZoneCleaningCapability": [
+    "Zonenauswahl",
+    "Zone Cleaning"
+  ],
+  "CombinedVirtualRestrictionsCapability": [
+    "Sperrbereiche",
+    "Combined Virtual Restrictions"
+  ],
+  "KeyLockCapability": [
+    "Kindersicherung",
+    "Key Lock"
+  ],
+  "AutoEmptyDockManualTriggerCapability": [
+    "Staubbehälter leeren",
+    "Auto Empty Dock Manual Trigger"
+  ],
+  "MopDockCleanManualTriggerCapability": [
+    "Mopp waschen",
+    "Mop Dock Clean Manual Trigger"
+  ],
+  "MopDockDryManualTriggerCapability": [
+    "Mopp trocknen",
+    "Mop Dock Dry Manual Trigger"
+  ],
+  "MopDockMopAutoDryingControlCapability": [
+    "Automatisches Trocknen",
+    "Mop Dock Mop Auto Drying"
+  ],
+  "AutoEmptyDockAutoEmptyIntervalControlCapability": [
+    "Entleerungsintervall",
+    "Auto Empty Dock Auto Empty Interval"
+  ],
+  "MopExtensionControlCapability": [
+    "Mopp ausfahren",
+    "Mop Extension"
+  ],
+  "CameraLightControlCapability": [
+    "Kameralicht",
+    "Camera Light"
+  ],
+  "ObstacleAvoidanceControlCapability": [
+    "Hindernisse vermeiden",
+    "Obstacle Avoidance"
+  ],
+  "MopDockMopWashTemperatureControlCapability": [
+    "Waschtemperatur",
+    "Mop Dock Mop Wash Temperature"
+  ],
+  "CarpetSensorModeControlCapability": [
+    "Teppicherkennung",
+    "Carpet Sensor Mode"
+  ],
+  "PetObstacleAvoidanceControlCapability": [
+    "Haustierhindernisse meiden",
+    "Pet Obstacle Avoidance"
+  ],
+  "MopTwistControlCapability": [
+    "Mopp schwenken",
+    "Mop Twist"
+  ],
+  "MopExtensionFurnitureLegHandlingControlCapability": [
+    "Möbelbeine umfahren",
+    "Mop Extension Furniture Leg Handling"
+  ],
+  "CollisionAvoidantNavigationControlCapability": [
+    "Kollisionen vermeiden",
+    "Collision Avoidant Navigation"
+  ],
+  "CarpetModeControlCapability": [
+    "Teppichmodus",
+    "Carpet Mode"
+  ],
+  "MapSegmentMaterialControlCapability": [
+    "Bodenmaterial",
+    "Map Segment Material"
+  ],
+  "CleanRouteControlCapability": [
+    "Fahrstrategie",
+    "Clean Route"
+  ],
+  "MopDockMopDryingTimeControlCapability": [
+    "Trocknungsdauer",
+    "Mop Dock Mop Drying Time"
+  ],
+  "AutoEmptyDockAutoEmptyDurationControlCapability": [
+    "Entleerungsdauer",
+    "Auto Empty Dock Auto Empty Duration"
+  ],
+  "ObstacleImagesCapability": [
+    "Hindernisfotos",
+    "Obstacle Images"
+  ],
+  "MapSegmentRenameCapability": [
+    "Raum umbenennen",
+    "Map Segment Rename"
+  ],
+  "QuirksCapability": [
+    "Geräteoptionen",
+    "Quirks"
+  ],
+  "WifiScanCapability": [
+    "WLAN suchen",
+    "Wifi Scan"
+  ],
+  "yes": [
+    "Ja",
+    "Yes"
+  ],
+  "no": [
+    "Nein",
+    "No"
+  ],
+  "processed": [
+    "Bestätigt",
+    "Acknowledged"
+  ],
+  "acknowledge": [
+    "Bestätigen",
+    "Acknowledge"
+  ],
+  "noEvents": [
+    "Keine Ereignisse",
+    "No events"
+  ],
+  "refresh": [
+    "Aktualisieren",
+    "Refresh"
+  ],
+  "logLevel": [
+    "Protokollstufe",
+    "Log level"
+  ],
+  "channel": [
+    "Updatekanal",
+    "Update channel"
+  ],
+  "stable": [
+    "Stabil",
+    "Stable"
+  ],
+  "beta": [
+    "Beta",
+    "Beta"
+  ],
+  "optionalEntities": [
+    "Optionale Home-Assistant-Entitäten",
+    "Optional Home Assistant entities"
+  ],
+  "mqtt": [
+    "MQTT",
+    "MQTT"
+  ],
+  "network": [
+    "Netzwerkerkennung",
+    "Network discovery"
+  ],
+  "auth": [
+    "Zugangsschutz",
+    "Access control"
+  ],
+  "ntp": [
+    "Zeitsynchronisierung",
+    "Time synchronization"
+  ],
+  "field_enabled": [
+    "Aktiviert",
+    "Enabled"
+  ],
+  "field_username": [
+    "Benutzername",
+    "Username"
+  ],
+  "field_password": [
+    "Passwort",
+    "Password"
+  ],
+  "field_server": [
+    "Zeitserver",
+    "Time server"
+  ],
+  "field_port": [
+    "Port",
+    "Port"
+  ],
+  "field_timeout": [
+    "Zeitlimit (ms)",
+    "Timeout (ms)"
+  ],
+  "field_interval": [
+    "Intervall (ms)",
+    "Interval (ms)"
+  ],
+  "field_connection_host": [
+    "Broker-Adresse",
+    "Broker address"
+  ],
+  "field_connection_port": [
+    "Broker-Port",
+    "Broker port"
+  ],
+  "field_identity_identifier": [
+    "Gerätekennung",
+    "Device identifier"
+  ],
+  "field_customizations_topicPrefix": [
+    "Topic-Präfix",
+    "Topic prefix"
+  ],
+  "field_connection_tls_enabled": [
+    "TLS verwenden",
+    "Use TLS"
+  ],
+  "field_connection_tls_ca": [
+    "CA-Zertifikat",
+    "CA certificate"
+  ],
+  "field_connection_authentication_credentials_enabled": [
+    "Mit Zugangsdaten anmelden",
+    "Authenticate with credentials"
+  ],
+  "field_connection_authentication_credentials_username": [
+    "MQTT-Benutzername",
+    "MQTT username"
+  ],
+  "field_connection_authentication_credentials_password": [
+    "MQTT-Passwort",
+    "MQTT password"
+  ],
+  "field_connection_authentication_clientCertificate_enabled": [
+    "Client-Zertifikat verwenden",
+    "Use client certificate"
+  ],
+  "field_connection_authentication_clientCertificate_certificate": [
+    "Client-Zertifikat",
+    "Client certificate"
+  ],
+  "field_connection_authentication_clientCertificate_key": [
+    "Privater Schlüssel",
+    "Private key"
+  ],
+  "locksKeys": [
+    "Sperrt die Tasten am Roboter",
+    "Locks the robot buttons"
+  ],
+  "all": [
+    "Alle ansehen",
+    "View all"
+  ],
+  "connected": [
+    "verbunden",
+    "connected"
+  ],
+  "duration": [
+    "Dauer",
+    "Duration"
+  ],
+  "area": [
+    "Fläche",
+    "Area"
+  ],
+  "cleanAll": [
+    "Alles reinigen",
+    "Clean all"
+  ],
+  "coordinates": [
+    "Koordinaten",
+    "Coordinates"
+  ],
+  "regular": [
+    "Sperrzone",
+    "No-go zone"
+  ],
+  "wall": [
+    "Virtuelle Wand",
+    "Virtual wall"
+  ],
+  "mop": [
+    "Wischen",
+    "Mop"
+  ],
+  "generic": [
+    "Standard",
+    "Generic"
+  ],
+  "wood": [
+    "Holz",
+    "Wood"
+  ],
+  "tile": [
+    "Fliesen",
+    "Tile"
+  ],
+  "trigger": [
+    "Entleeren",
+    "Empty"
+  ],
+  "start_mapping": [
+    "Kartierung starten",
+    "Start mapping"
+  ],
+  "play_test_sound": [
+    "Testton abspielen",
+    "Play test sound"
+  ],
+  "avoid": [
+    "Meiden",
+    "Avoid"
+  ],
+  "off": [
+    "Aus",
+    "Off"
+  ],
+  "lift": [
+    "Anheben",
+    "Lift"
+  ],
+  "cold": [
+    "Kalt",
+    "Cold"
+  ],
+  "warm": [
+    "Warm",
+    "Warm"
+  ],
+  "hot": [
+    "Heiß",
+    "Hot"
+  ],
+  "low": [
+    "Niedrig",
+    "Low"
+  ],
+  "medium": [
+    "Mittel",
+    "Medium"
+  ],
+  "high": [
+    "Hoch",
+    "High"
+  ],
+  "short": [
+    "Kurz",
+    "Short"
+  ],
+  "long": [
+    "Lang",
+    "Long"
+  ],
+  "quick": [
+    "Schnell",
+    "Quick"
+  ],
+  "deep": [
+    "Gründlich",
+    "Deep"
+  ],
+  "frequent": [
+    "Häufig",
+    "Frequent"
+  ],
+  "infrequent": [
+    "Selten",
+    "Infrequent"
+  ],
+  "vacuum": [
+    "Saugen",
+    "Vacuum"
+  ],
+  "vacuum_and_mop": [
+    "Saugen und wischen",
+    "Vacuum and mop"
+  ],
+  "vacuum_then_mop": [
+    "Saugen, dann wischen",
+    "Vacuum then mop"
+  ],
+  "replaceJob": [
+    "Laufenden Auftrag durch diese Auswahl ersetzen?",
+    "Replace the current job with this selection?"
+  ],
+  "desc_job": [
+    "Saugkraft, Modus und Wasser",
+    "Suction, mode and water"
+  ],
+  "desc_sensors": [
+    "Erkennung und Ausweichen",
+    "Detection and avoidance"
+  ],
+  "desc_general": [
+    "Ton, WLAN, Karte und Räume",
+    "Sound, Wi-Fi, map and rooms"
+  ],
+  "desc_station": [
+    "Entleeren, waschen und trocknen",
+    "Empty, wash and dry"
+  ],
+  "desc_system": [
+    "Verbindungen, Version und Diagnose",
+    "Connections, version and diagnostics"
+  ],
+  "obstacles": [
+    "Hindernisse",
+    "Obstacles"
+  ],
+  "crashLog": [
+    "Absturzprotokoll",
+    "Crash log"
+  ],
+  "unknownRequests": [
+    "Unbekannte Anfragen",
+    "Unknown requests"
+  ],
+  "firmwareFresh": [
+    "Aktueller Firmwarestatus",
+    "Fresh firmware status"
+  ],
+  "available": [
+    "Verfügbar",
+    "Available"
+  ],
+  "truncated": [
+    "Protokollauszug gekürzt",
+    "Log excerpt truncated"
+  ],
+  "count": [
+    "Anzahl",
+    "Count"
+  ],
+  "lastTimestamp": [
+    "Letzter Zeitpunkt",
+    "Latest timestamp"
+  ],
+  "timestamp": [
+    "Zeitpunkt",
+    "Time"
+  ],
+  "uptime": [
+    "Laufzeit (s)",
+    "Uptime (s)"
+  ],
+  "arch": [
+    "Architektur",
+    "Architecture"
+  ],
+  "hostname": [
+    "Gerätename",
+    "Hostname"
+  ],
+  "load": [
+    "Systemlast",
+    "System load"
+  ],
+  "cpus": [
+    "Prozessorkerne",
+    "CPU cores"
+  ],
+  "usage": [
+    "Auslastung (%)",
+    "Usage (%)"
+  ],
+  "mem": [
+    "Speicher (Byte)",
+    "Memory (bytes)"
+  ],
+  "total": [
+    "Gesamt",
+    "Total"
+  ],
+  "free": [
+    "Verfügbar",
+    "Available"
+  ],
+  "valetudo_current": [
+    "Service-RSS",
+    "Service RSS"
+  ],
+  "valetudo_max": [
+    "Service-Spitzenwert",
+    "Peak service RSS"
+  ],
+  "currentVersion": [
+    "Installierte Version",
+    "Installed version"
+  ],
+  "zeroconfHostname": [
+    "Lokaler Gerätename",
+    "Local hostname"
+  ],
+  "field_interfaces_homeassistant_enabled": [
+    "Home-Assistant-Erkennung",
+    "Home Assistant discovery"
+  ],
+  "field_customizations_provideMapData": [
+    "Karte über MQTT freigeben",
+    "Publish maps over MQTT"
+  ],
+  "robotCoords": [
+    "Roboterposition",
+    "Robot position"
+  ],
+  "pathPoints": [
+    "Aufgezeichnete Wegpunkte",
+    "Recorded path points"
+  ],
+  "newTimer": [
+    "Neuer Zeitplan",
+    "New schedule"
+  ],
+  "newFavorite": [
+    "Neuer Favorit",
+    "New favorite"
+  ],
+  "utcTime": [
+    "Uhrzeit (UTC)",
+    "Time (UTC)"
+  ],
+  "timerTarget": [
+    "Reinigungsbereich",
+    "Cleaning area"
+  ],
+  "currentPreset": [
+    "Aktuelle Einstellung",
+    "Current setting"
+  ],
+  "full_cleanup": [
+    "Alle Räume",
+    "All rooms"
+  ],
+  "segment_cleanup": [
+    "Ausgewählte Räume",
+    "Selected rooms"
+  ],
+  "savedSelection": [
+    "Gespeicherte Auswahl",
+    "Saved selection"
+  ],
+  "storePasses": [
+    "Durchgänge mitspeichern",
+    "Save selected passes"
+  ],
+  "timerHint": [
+    "Lege fest, wann und in welchen Räumen gereinigt wird.",
+    "Choose when to clean and which rooms to include."
+  ],
+  "favoriteHint": [
+    "Gespeicherte Raum- und Zonenauswahlen lassen sich direkt starten.",
+    "Start a saved room or zone selection in one tap."
+  ],
+  "cancel": [
+    "Abbrechen",
+    "Cancel"
+  ],
+  "more": [
+    "Mehr zu",
+    "More options for"
+  ],
+  "confirmDelete": [
+    "Eintrag löschen?",
+    "Delete entry?"
+  ],
+  "inactive": [
+    "Inaktiv",
+    "Off"
+  ],
+  "addZone": [
+    "Zone hinzufügen",
+    "Add zone"
+  ],
+  "ssid": [
+    "Netzwerkname (SSID)",
+    "Network name (SSID)"
+  ],
+  "viewSavedMap": [
+    "Auf Karte ansehen",
+    "View on map"
+  ],
+  "currentJob": [
+    "Aktuelle Reinigung",
+    "Current cleanup"
+  ],
+  "noObstacles": [
+    "Keine Hindernisse gemeldet",
+    "No obstacles reported"
+  ],
+  "undo": [
+    "Rückgängig",
+    "Undo"
+  ],
+  "clearSelection": [
+    "Auswahl löschen",
+    "Clear selection"
+  ],
+  "selectAll": [
+    "Alle wählen",
+    "Select all"
+  ],
+  "sharedPasses": [
+    "Gemeinsame Durchgänge",
+    "Passes for this selection"
+  ],
+  "fewerPasses": [
+    "Weniger Durchgänge",
+    "Fewer passes"
+  ],
+  "morePasses": [
+    "Mehr Durchgänge",
+    "More passes"
+  ],
+  "tapRooms": [
+    "Räume auf der Karte antippen, um sie zu wählen.",
+    "Tap rooms on the map to select them."
+  ],
+  "dockAndMop": [
+    "Station und Mopp",
+    "Dock and mop"
+  ],
+  "quietTime": [
+    "Ruhezeit",
+    "Quiet hours"
+  ],
+  "quietHint": [
+    "Kein Ton und keine automatischen Fahrten",
+    "Silences sound and scheduled runs"
+  ],
+  "audioSafety": [
+    "Ton und Sicherheit",
+    "Sound and safety"
+  ],
+  "networkSignal": [
+    "Netzwerk und Signal",
+    "Network and signal"
+  ],
+  "mapsRooms": [
+    "Karte und Räume",
+    "Map and rooms"
+  ],
+  "carpet": [
+    "Teppich",
+    "Carpet"
+  ],
+  "dustDock": [
+    "Staubstation",
+    "Dust station"
+  ],
+  "mopWash": [
+    "Mopp und Waschen",
+    "Mop washing"
+  ],
+  "Hair Cutting": [
+    "Haare schneiden",
+    "Hair Cutting"
+  ],
+  "Hair Cutting Turbo": [
+    "Haare schneiden: Turbo",
+    "Hair Cutting Turbo"
+  ],
+  "AI Obstacle Classification": [
+    "KI-Einordnung",
+    "AI Obstacle Classification"
+  ],
+  "Quiet Auto-Empty": [
+    "Leise leeren",
+    "Quiet Auto-Empty"
+  ],
+  "Cliff Sensors": [
+    "Klippensensoren",
+    "Cliff Sensors"
+  ],
+  "Carpet First": [
+    "Teppiche zuerst",
+    "Carpet First"
+  ],
+  "Deep Carpet Cleaning": [
+    "Teppich-Tiefenreinigung",
+    "Deep Carpet Cleaning"
+  ],
+  "Increased Carpet Avoidance": [
+    "Teppiche weiträumig meiden",
+    "Increased Carpet Avoidance"
+  ],
+  "Stain Cleaning": [
+    "Flecken erkennen",
+    "Stain Cleaning"
+  ],
+  "Mop Cleaning Frequency": [
+    "Mopp nachbefeuchten alle",
+    "Mop Cleaning Frequency"
+  ],
+  "Mop Dock Mop Wash Intensity": [
+    "Waschintensität",
+    "Mop Dock Mop Wash Intensity"
+  ],
+  "Mop Dock Self-cleaning Frequency": [
+    "Station reinigt sich selbst",
+    "Mop Dock Self-cleaning Frequency"
+  ],
+  "Threshold Recognition": [
+    "Schwellen erkennen",
+    "Threshold Recognition"
+  ],
+  "Threshold Boost": [
+    "Schwellen-Boost",
+    "Threshold Boost"
+  ],
+  "every_cleanup": [
+    "Jede Reinigung",
+    "every cleanup"
+  ],
+  "every_3_cleanups": [
+    "Jede dritte Reinigung",
+    "every 3 cleanups"
+  ],
+  "every_5_cleanups": [
+    "Jede fünfte Reinigung",
+    "every 5 cleanups"
+  ],
+  "quiet": [
+    "Leise",
+    "quiet"
+  ],
+  "normal": [
+    "Normal",
+    "normal"
+  ],
+  "strong": [
+    "Stark",
+    "strong"
+  ],
+  "on": [
+    "Ein",
+    "on"
+  ],
+  "every_5_m2": [
+    "5 m²",
+    "5 m²"
+  ],
+  "every_10_m2": [
+    "10 m²",
+    "10 m²"
+  ],
+  "every_15_m2": [
+    "15 m²",
+    "15 m²"
+  ],
+  "every_20_m2": [
+    "20 m²",
+    "20 m²"
+  ],
+  "every_25_m2": [
+    "25 m²",
+    "25 m²"
+  ],
+  "cliffWarning": [
+    "Ausschalten kann zum Sturz führen",
+    "Disabling sensors can cause a fall"
+  ],
+  "tankRecovery": [
+    "Der Frischwassertank der Station ist leer oder fehlt. Tank füllen und wieder einsetzen.",
+    "The clean-water tank at the dock is empty or missing. Refill and reseat the tank."
+  ],
+  "firmwareUnavailable": [
+    "Der Webdienst ist erreichbar. Die Roboter-Firmware antwortet nicht. Angezeigte Kartendaten stammen aus der letzten Verbindung.",
+    "The web service is reachable. The robot firmware is unresponsive. Any displayed map comes from the last connection."
+  ],
+  "serviceUnavailable": [
+    "Die Verbindung zum Webdienst ist unterbrochen. Prüfe die WLAN-Verbindung.",
+    "The web service is unreachable. Check the Wi-Fi connection."
+  ],
+  "reconnectNow": [
+    "Erneut verbinden",
+    "Reconnect"
+  ],
+  "releaseRecovery": [
+    "Nach einem Update lässt sich mit /userdata/j15/ctl rollback die vorherige Serviceversion aktivieren. Für die Rückkehr zu Valetudo auf dem Installationsrechner ./install.sh --uninstall ROBOT mit dem SSH-Profil des Geräts ausführen.",
+    "After an update, use /userdata/j15/ctl rollback to activate the previous service version. To restore Valetudo, run ./install.sh --uninstall ROBOT on the installation computer using the device’s SSH profile."
+  ],
+  "disableCliffsTitle": [
+    "Klippensensoren ausschalten?",
+    "Turn off cliff sensors?"
+  ],
+  "disableCliffsWarning": [
+    "Der Roboter kann dann Treppen hinunterstürzen und sich dabei selbst zerstören.",
+    "The robot could fall down stairs and be destroyed."
+  ],
+  "acknowledgeRisk": [
+    "Ich habe das verstanden",
+    "I understand the risk"
+  ],
+  "disableCliffs": [
+    "Ausschalten",
+    "Turn off"
+  ],
+  "jobOptions": [
+    "Startoptionen",
+    "Cleaning options"
+  ],
+  "deviceSetting": [
+    "Geräteeinstellung",
+    "Device setting"
+  ],
+  "applyOptions": [
+    "Gültigkeit",
+    "Apply settings"
+  ],
+  "onlyOnce": [
+    "Nur dieses Mal",
+    "Just this time"
+  ],
+  "saveDefault": [
+    "Als Standard speichern",
+    "Save as default"
+  ],
+  "startJob": [
+    "Reinigung starten",
+    "Start cleaning"
+  ],
+  "doneOptions": [
+    "Übernehmen",
+    "Apply"
+  ],
+  "quickOnce": [
+    "Die schnelle Route gilt laut Gerät nur für diesen Lauf.",
+    "The robot supports the quick route for one run only."
+  ],
+  "restartJob": [
+    "Neu starten",
+    "Start a new job"
+  ],
+  "returnDock": [
+    "Zur Basis",
+    "Return to dock"
+  ],
+  "endJob": [
+    "Reinigung beenden",
+    "End cleaning"
+  ],
+  "stopHint": [
+    "Pause lässt sich fortsetzen. Beenden schließt den Auftrag ohne Rückkehrbefehl ab.",
+    "Pause lets you resume. Ending the job does not send a return-to-dock command."
+  ],
+  "favoritePasses": [
+    "Wie im Favoriten gespeichert",
+    "As saved in the favorite"
+  ],
+  "displayName": [
+    "Anzeigename des Roboters",
+    "Robot display name"
+  ],
+  "vendorGuard": [
+    "Überwachung des Firmware-Clients",
+    "Firmware client monitoring"
+  ],
+  "present": [
+    "Prozess läuft",
+    "Process running"
+  ],
+  "pid": [
+    "Prozess-ID",
+    "Process ID"
+  ],
+  "absenceSeconds": [
+    "Aktuelle Ausfallzeit (s)",
+    "Current absence (s)"
+  ],
+  "lastAbsenceSeconds": [
+    "Letzte Ausfallzeit (s)",
+    "Last absence (s)"
+  ],
+  "quarantined": [
+    "Dateien insgesamt isoliert",
+    "Total files quarantined"
+  ],
+  "restarts": [
+    "Angeforderte Client-Neustarts",
+    "Requested client restarts"
+  ],
+  "reboots": [
+    "Angeforderte Geräte-Neustarts",
+    "Requested device reboots"
+  ],
+  "sequence": [
+    "Ereignisnummer",
+    "Event number"
+  ],
+  "lastAction": [
+    "Letzte Aktion",
+    "Last action"
+  ],
+  "lastCrashTimestamp": [
+    "Letzter Absturz (Roboterzeit)",
+    "Last crash (robot time)"
+  ],
+  "guard.quarantined": [
+    "Leere Datei isoliert",
+    "Empty file quarantined"
+  ],
+  "guard.expired": [
+    "Älteste leere Datei entfernt",
+    "Oldest empty file removed"
+  ],
+  "guard.restart": [
+    "Client-Neustart angefordert",
+    "Client restart requested"
+  ],
+  "guard.reboot": [
+    "Geräte-Neustart angefordert",
+    "Device reboot requested"
+  ],
+  "handshakeFailures": [
+    "Fehlgeschlagene TLS-Verbindungen",
+    "TLS handshake failures"
+  ],
+  "earlyClose": [
+    "Vorzeitiges Verbindungsende",
+    "Early close"
+  ],
+  "protocol": [
+    "Protokoll",
+    "Protocol"
+  ],
+  "timeoutOrCancelled": [
+    "Zeitlimit oder Abbruch",
+    "Timeout or cancellation"
+  ],
+  "other": [
+    "Sonstige",
+    "Other"
+  ],
+  "sessionFailures": [
+    "Fehler nach dem TLS-Verbindungsaufbau",
+    "Errors after TLS negotiation"
+  ],
+  "nightVolume": [
+    "Nachtlautstärke",
+    "Night volume"
+  ],
+  "nightSchedule": [
+    "Zeitplan aktiv",
+    "Schedule enabled"
+  ],
+  "nightHint": [
+    "Am Ende gilt die vorherige Lautstärke, mindestens 60 %.",
+    "At the end, the previous volume returns, with a minimum of 60%."
+  ],
+  "nightLevel": [
+    "Nachtlautstärke (%)",
+    "Night volume (%)"
+  ],
+  "guard.quietDeferred": [
+    "Neustart wegen fehlender Ruhebestätigung verschoben",
+    "Reboot deferred pending quiet-volume confirmation"
+  ]
+}

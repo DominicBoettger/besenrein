@@ -1,0 +1,4 @@
+# Incoming owner files may change during collection. Reviewed captures live in dated or numbered run directories.
+/*.json
+/*.jsonl
+/MANIFEST.md

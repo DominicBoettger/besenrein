@@ -1,0 +1,223 @@
+[
+ {
+  "s": 0,
+  "http": 200,
+  "resp": "OK"
+ },
+ {
+  "s": 5.1,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 10.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 15.4,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 20.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 25.7,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 30.8,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 36.0,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 41.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 46.4,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 51.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 56.8,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 61.8,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 67.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 72.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 77.7,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 82.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 88.2,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 93.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 98.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 103.6,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 108.9,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 114.0,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 119.3,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ },
+ {
+  "s": 124.5,
+  "state": {
+   "dock": "cleaning",
+   "battery": 99,
+   "status": "docked",
+   "flag": "resumable"
+  }
+ }
+]

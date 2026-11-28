@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "poll": 1,
+      "work_status": 5,
+      "battery": 83
+    },
+    {
+      "poll": 6,
+      "work_status": 18,
+      "station_error": 106,
+      "battery": 82
+    },
+    {
+      "poll": 12,
+      "work_status": 18,
+      "station_error": 0,
+      "battery": 82
+    }
+  ],
+  "drive": {
+    "seed": 529,
+    "seconds_per_poll": 6
+  },
+  "map_record": "info_map 1 0 0 63 47 eJxblUwhYMQHkpkIgFH9o/pH9VNJP8MQd//g009I+2DXz4xaVjODACnlNzMhQGP9yaP6B4l+hiHu/lH9o/qHpX4KAQDP+YK1",
+  "semantic_record": "eJzj4uFglGLh4BHg92LiiOfi4WAH8jQEFEA8AByPAno=",
+  "carpet_record": "eJxjYmRkAAM2BiEGAQZOAAEKADY="
+}

@@ -1,0 +1,565 @@
+{
+  "homeassistant/vacuum/FixtureRobot/FixtureRobot_vacuum/config": {
+    "name": "Robot",
+    "default_entity_id": "vacuum.valetudo_fixturerobot",
+    "supported_features": [
+      "status",
+      "start",
+      "stop",
+      "pause",
+      "return_home",
+      "fan_speed",
+      "locate"
+    ],
+    "state_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_vacuum/state",
+    "command_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_vacuum/command",
+    "payload_start": "START",
+    "payload_pause": "PAUSE",
+    "payload_return_to_base": "HOME",
+    "payload_stop": "STOP",
+    "payload_locate": "LOCATE",
+    "fan_speed_list": [
+      "min",
+      "low",
+      "medium",
+      "high"
+    ],
+    "set_fan_speed_topic": "fixtureprefix/FixtureRobot/FanSpeedControlCapability/preset/set",
+    "unique_id": "FixtureRobot_vacuum",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_MapSegments/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_sensor_MapSegments",
+    "icon": "mdi:vector-selection",
+    "json_attributes_topic": "fixtureprefix/FixtureRobot/MapData/segments",
+    "json_attributes_template": "{{ value }}",
+    "name": "Map segments",
+    "default_entity_id": "sensor.valetudo_fixturerobot_map_segments",
+    "unique_id": "FixtureRobot_sensor_MapSegments",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/camera/FixtureRobot/FixtureRobot_camera_MapData/config": {
+    "topic": "fixtureprefix/FixtureRobot/MapData/map-data-hass",
+    "name": "Map data",
+    "default_entity_id": "camera.valetudo_fixturerobot_map_data",
+    "unique_id": "FixtureRobot_camera_MapData",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_ValetudoEvents/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_sensor_ValetudoEvents",
+    "icon": "mdi:bell",
+    "json_attributes_topic": "fixtureprefix/FixtureRobot/ValetudoEvents/valetudo_events",
+    "json_attributes_template": "{{ value }}",
+    "name": "Events",
+    "default_entity_id": "sensor.valetudo_fixturerobot_events",
+    "unique_id": "FixtureRobot_sensor_ValetudoEvents",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/select/FixtureRobot/FixtureRobot_select_FanSpeedControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/FanSpeedControlCapability/preset",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/FanSpeedControlCapability/preset/set",
+    "options": [
+      "min",
+      "low",
+      "medium",
+      "high"
+    ],
+    "icon": "mdi:fan",
+    "entity_category": "config",
+    "name": "Fan",
+    "default_entity_id": "select.valetudo_fixturerobot_fan",
+    "unique_id": "FixtureRobot_select_FanSpeedControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/button/FixtureRobot/FixtureRobot_button_LocateCapability/config": {
+    "command_topic": "fixtureprefix/FixtureRobot/LocateCapability/locate/set",
+    "payload_press": "PERFORM",
+    "icon": "mdi:map-marker-question",
+    "enabled_by_default": false,
+    "entity_category": "diagnostic",
+    "name": "Play locate sound",
+    "default_entity_id": "button.valetudo_fixturerobot_play_locate_sound",
+    "unique_id": "FixtureRobot_button_LocateCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/select/FixtureRobot/FixtureRobot_select_WaterUsageControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/WaterUsageControlCapability/preset",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/WaterUsageControlCapability/preset/set",
+    "options": [
+      "min",
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
+    "icon": "mdi:water-pump",
+    "entity_category": "config",
+    "name": "Water",
+    "default_entity_id": "select.valetudo_fixturerobot_water",
+    "unique_id": "FixtureRobot_select_WaterUsageControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/select/FixtureRobot/FixtureRobot_select_OperationModeControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/OperationModeControlCapability/preset",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/OperationModeControlCapability/preset/set",
+    "options": [
+      "vacuum_and_mop",
+      "vacuum",
+      "mop",
+      "vacuum_then_mop"
+    ],
+    "icon": "mdi:developer-board",
+    "entity_category": "config",
+    "name": "Mode",
+    "default_entity_id": "select.valetudo_fixturerobot_mode",
+    "unique_id": "FixtureRobot_select_OperationModeControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_WifiConfigurationCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_sensor_WifiConfigurationCapability",
+    "value_template": "{{ value_json.state }}",
+    "unit_of_measurement": "dBm",
+    "icon": "mdi:wifi",
+    "json_attributes_topic": "fixtureprefix/FixtureRobot/hass/FixtureRobot_sensor_WifiConfigurationCapability",
+    "json_attributes_template": "{{ value_json.attributes | to_json }}",
+    "entity_category": "diagnostic",
+    "device_class": "signal_strength",
+    "state_class": "measurement",
+    "name": "Wi-Fi configuration",
+    "default_entity_id": "sensor.valetudo_fixturerobot_wi-fi_configuration",
+    "unique_id": "FixtureRobot_sensor_WifiConfigurationCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/button/FixtureRobot/FixtureRobot_button_AutoEmptyDockManualTriggerCapability/config": {
+    "command_topic": "fixtureprefix/FixtureRobot/AutoEmptyDockManualTriggerCapability/trigger/set",
+    "payload_press": "PERFORM",
+    "icon": "mdi:delete-restore",
+    "name": "Trigger Auto Empty Dock",
+    "default_entity_id": "button.valetudo_fixturerobot_trigger_auto_empty_dock",
+    "unique_id": "FixtureRobot_button_AutoEmptyDockManualTriggerCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_CurrentStatisticsCapability_time/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/CurrentStatisticsCapability/time",
+    "icon": "mdi:equalizer",
+    "entity_category": "diagnostic",
+    "unit_of_measurement": "s",
+    "device_class": "duration",
+    "state_class": "measurement",
+    "name": "Current Statistics Time",
+    "default_entity_id": "sensor.valetudo_fixturerobot_current_statistics_time",
+    "unique_id": "FixtureRobot_sensor_CurrentStatisticsCapability_time",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_CurrentStatisticsCapability_area/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/CurrentStatisticsCapability/area",
+    "icon": "mdi:equalizer",
+    "entity_category": "diagnostic",
+    "unit_of_measurement": "cm²",
+    "device_class": "area",
+    "state_class": "measurement",
+    "name": "Current Statistics Area",
+    "default_entity_id": "sensor.valetudo_fixturerobot_current_statistics_area",
+    "unique_id": "FixtureRobot_sensor_CurrentStatisticsCapability_area",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/number/FixtureRobot/FixtureRobot_number_SpeakerVolumeControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/SpeakerVolumeControlCapability/value",
+    "command_topic": "fixtureprefix/FixtureRobot/SpeakerVolumeControlCapability/value/set",
+    "icon": "mdi:volume-source",
+    "entity_category": "config",
+    "name": "Speaker volume",
+    "default_entity_id": "number.valetudo_fixturerobot_speaker_volume",
+    "unique_id": "FixtureRobot_number_SpeakerVolumeControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/switch/FixtureRobot/FixtureRobot_switch_KeyLockCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/KeyLockCapability/enabled",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/KeyLockCapability/enabled/set",
+    "icon": "mdi:lock",
+    "entity_category": "config",
+    "name": "Lock Keys",
+    "default_entity_id": "switch.valetudo_fixturerobot_lock_keys",
+    "unique_id": "FixtureRobot_switch_KeyLockCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/switch/FixtureRobot/FixtureRobot_switch_ObstacleAvoidanceControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/ObstacleAvoidanceControlCapability/enabled",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/ObstacleAvoidanceControlCapability/enabled/set",
+    "icon": "mdi:cable-data",
+    "entity_category": "config",
+    "name": "Obstacle Avoidance",
+    "default_entity_id": "switch.valetudo_fixturerobot_obstacle_avoidance",
+    "unique_id": "FixtureRobot_switch_ObstacleAvoidanceControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/switch/FixtureRobot/FixtureRobot_switch_PetObstacleAvoidanceControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/PetObstacleAvoidanceControlCapability/enabled",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/PetObstacleAvoidanceControlCapability/enabled/set",
+    "icon": "mdi:paw",
+    "entity_category": "config",
+    "name": "Pet Obstacle Avoidance",
+    "default_entity_id": "switch.valetudo_fixturerobot_pet_obstacle_avoidance",
+    "unique_id": "FixtureRobot_switch_PetObstacleAvoidanceControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/switch/FixtureRobot/FixtureRobot_switch_CarpetModeControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/CarpetModeControlCapability/enabled",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/CarpetModeControlCapability/enabled/set",
+    "icon": "mdi:access-point",
+    "entity_category": "config",
+    "name": "Carpet Mode",
+    "default_entity_id": "switch.valetudo_fixturerobot_carpet_mode",
+    "unique_id": "FixtureRobot_switch_CarpetModeControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/select/FixtureRobot/FixtureRobot_select_CarpetSensorModeControlCapability/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/CarpetSensorModeControlCapability/mode",
+    "value_template": "{{ value }}",
+    "command_topic": "fixtureprefix/FixtureRobot/CarpetSensorModeControlCapability/mode/set",
+    "options": [
+      "avoid",
+      "off",
+      "lift"
+    ],
+    "icon": "mdi:waves",
+    "entity_category": "config",
+    "name": "Carpet Sensor Mode",
+    "default_entity_id": "select.valetudo_fixturerobot_carpet_sensor_mode",
+    "unique_id": "FixtureRobot_select_CarpetSensorModeControlCapability",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_battery_level/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/BatteryStateAttribute/level",
+    "icon": "mdi:battery",
+    "entity_category": "diagnostic",
+    "unit_of_measurement": "%",
+    "device_class": "battery",
+    "state_class": "measurement",
+    "name": "Battery level",
+    "default_entity_id": "sensor.valetudo_fixturerobot_battery_level",
+    "unique_id": "FixtureRobot_sensor_battery_level",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_error/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/StatusStateAttribute/error_description",
+    "icon": "mdi:alert",
+    "entity_category": "diagnostic",
+    "json_attributes_topic": "fixtureprefix/FixtureRobot/StatusStateAttribute/error",
+    "name": "Error",
+    "default_entity_id": "sensor.valetudo_fixturerobot_error",
+    "unique_id": "FixtureRobot_sensor_error",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_status_flag/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/StatusStateAttribute/flag",
+    "icon": "mdi:flag",
+    "entity_category": "diagnostic",
+    "name": "Status Flag",
+    "default_entity_id": "sensor.valetudo_fixturerobot_status_flag",
+    "unique_id": "FixtureRobot_sensor_status_flag",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/binary_sensor/FixtureRobot/FixtureRobot_binary_sensor_mop_attachment/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/AttachmentStateAttribute/mop",
+    "payload_off": "false",
+    "payload_on": "true",
+    "entity_category": "diagnostic",
+    "name": "Mop attachment",
+    "default_entity_id": "binary_sensor.valetudo_fixturerobot_mop_attachment",
+    "unique_id": "FixtureRobot_binary_sensor_mop_attachment",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  },
+  "homeassistant/sensor/FixtureRobot/FixtureRobot_sensor_dock_status/config": {
+    "state_topic": "fixtureprefix/FixtureRobot/DockStatusStateAttribute/status",
+    "icon": "mdi:home",
+    "entity_category": "diagnostic",
+    "name": "Dock Status",
+    "default_entity_id": "sensor.valetudo_fixturerobot_dock_status",
+    "unique_id": "FixtureRobot_sensor_dock_status",
+    "availability_topic": "fixtureprefix/FixtureRobot/$state",
+    "payload_available": "ready",
+    "payload_not_available": "lost",
+    "device": {
+      "manufacturer": "Valetudo",
+      "model": "Eureka J15 Max Ultra",
+      "name": "Fixture Name",
+      "identifiers": [
+        "FixtureRobot"
+      ],
+      "sw_version": "fixture-version",
+      "configuration_url": "http://valetudo-fixturerobot.local"
+    }
+  }
+}

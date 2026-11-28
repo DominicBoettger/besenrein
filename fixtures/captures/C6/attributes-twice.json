@@ -1,0 +1,143 @@
+{
+  "interval_s": 5,
+  "statuses": [
+    200,
+    200
+  ],
+  "samples": [
+    [
+      {
+        "__class": "AttachmentStateAttribute",
+        "metaData": {},
+        "type": "mop",
+        "attached": true
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "water_tank_clean",
+        "value": "ok"
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "water_tank_dirty",
+        "value": "ok"
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "dustbag",
+        "value": "ok"
+      },
+      {
+        "__class": "DockStatusStateAttribute",
+        "metaData": {},
+        "value": "idle"
+      },
+      {
+        "__class": "BatteryStateAttribute",
+        "metaData": {},
+        "level": 100,
+        "flag": "none"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 3
+        },
+        "type": "fan_speed",
+        "value": "high"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 0
+        },
+        "type": "operation_mode",
+        "value": "vacuum_and_mop"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 115
+        },
+        "type": "water_grade",
+        "value": "medium"
+      },
+      {
+        "__class": "StatusStateAttribute",
+        "metaData": {},
+        "value": "docked",
+        "flag": "none"
+      }
+    ],
+    [
+      {
+        "__class": "AttachmentStateAttribute",
+        "metaData": {},
+        "type": "mop",
+        "attached": true
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "water_tank_clean",
+        "value": "ok"
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "water_tank_dirty",
+        "value": "ok"
+      },
+      {
+        "__class": "DockComponentStateAttribute",
+        "metaData": {},
+        "type": "dustbag",
+        "value": "ok"
+      },
+      {
+        "__class": "DockStatusStateAttribute",
+        "metaData": {},
+        "value": "idle"
+      },
+      {
+        "__class": "BatteryStateAttribute",
+        "metaData": {},
+        "level": 100,
+        "flag": "none"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 3
+        },
+        "type": "fan_speed",
+        "value": "high"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 0
+        },
+        "type": "operation_mode",
+        "value": "vacuum_and_mop"
+      },
+      {
+        "__class": "PresetSelectionStateAttribute",
+        "metaData": {
+          "rawValue": 115
+        },
+        "type": "water_grade",
+        "value": "medium"
+      },
+      {
+        "__class": "StatusStateAttribute",
+        "metaData": {},
+        "value": "docked",
+        "flag": "none"
+      }
+    ]
+  ]
+}

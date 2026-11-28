@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Besenrein logo: a broom with a sparkle</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6f6a"/>
+      <stop offset="1" stop-color="#173b44"/>
+    </linearGradient>
+    <linearGradient id="bristle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c85f"/>
+      <stop offset="1" stop-color="#e09f3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <!-- handle -->
+  <rect x="150" y="26" width="14" height="124" rx="7" fill="#f2efe6" transform="rotate(28 157 88)"/>
+  <!-- binding -->
+  <path d="M84 146 L132 118 L152 152 L104 180 Z" fill="#c9553d"/>
+  <!-- bristles -->
+  <path d="M104 180 L152 152 L186 206 Q150 238 92 226 Q74 214 104 180 Z" fill="url(#bristle)"/>
+  <g stroke="#b97a26" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M118 186 L108 222"/><path d="M134 178 L128 226"/>
+    <path d="M150 170 L148 228"/><path d="M166 176 L170 220"/>
+  </g>
+  <!-- sparkle -->
+  <path d="M60 64 L67 84 L87 91 L67 98 L60 118 L53 98 L33 91 L53 84 Z" fill="#ffffff"/>
+  <path d="M204 150 L208 161 L219 165 L208 169 L204 180 L200 169 L189 165 L200 161 Z" fill="#ffffff" opacity=".85"/>
+</svg>

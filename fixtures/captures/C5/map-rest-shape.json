@@ -1,0 +1,62 @@
+{
+  "status": 200,
+  "download_bytes": 37438,
+  "top_level_keys": [
+    "__class",
+    "metaData",
+    "size",
+    "pixelSize",
+    "layers",
+    "entities"
+  ],
+  "metaData_keys": [
+    "version",
+    "nonce",
+    "totalLayerArea"
+  ],
+  "size_is_pixels": true,
+  "pixelSize": 5,
+  "layer_count": 10,
+  "layer_types": [
+    "segment",
+    "wall"
+  ],
+  "layers_sample": [
+    {
+      "type": "wall",
+      "dimension_keys": [
+        "x",
+        "y",
+        "pixelCount"
+      ],
+      "has_compressedPixels": true,
+      "pixel_array_len_class": "omitted"
+    },
+    {
+      "type": "segment",
+      "dimension_keys": [
+        "x",
+        "y",
+        "pixelCount"
+      ],
+      "has_compressedPixels": true,
+      "pixel_array_len_class": "omitted"
+    },
+    {
+      "type": "segment",
+      "dimension_keys": [
+        "x",
+        "y",
+        "pixelCount"
+      ],
+      "has_compressedPixels": true,
+      "pixel_array_len_class": "omitted"
+    }
+  ],
+  "entity_type_counts": {
+    "carpet": 7,
+    "charger_location": 1,
+    "robot_position": 1
+  },
+  "note": "shape only; no coordinates, pixels, nonces or segment ids exported"
+}

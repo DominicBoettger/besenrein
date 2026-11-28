@@ -1,0 +1,280 @@
+header.selectionHeader {
+  align-items: center;
+  justify-content: initial;
+  gap: 10px;
+}
+.selectionHeader > button:last-child {
+  margin-left: auto;
+}
+.mapTabs,
+.zoneTools,
+.mapJobActions,
+.selectionActions,
+.passesRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mapTabs {
+  padding: 4px;
+  background: #14171d;
+  border-radius: 14px;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 10px;
+}
+header .mapTabs {
+  margin: 0;
+}
+.mapTabs button,
+.zoneTools button {
+  font-size: 13px;
+  border: 0;
+  background: transparent;
+}
+.mapTabs button[aria-pressed="true"] {
+  background: #f2a33a;
+  color: #1a1204;
+}
+.mapTabs .selectAll {
+  color: var(--accent);
+}
+.selectingMap .mapCard,
+.watchingMap .mapCard {
+  padding: 6px;
+  position: relative;
+}
+.selectingMap .mapHead,
+.watchingMap .mapHead,
+.selectingMap .legend,
+.watchingMap .legend {
+  display: none;
+}
+.selectingMap .mapScene canvas,
+.watchingMap .mapScene canvas {
+  height: clamp(260px, 41vh, 550px);
+}
+.selectingMap .mapInstruction {
+  text-align: center;
+  margin: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.mapJobInfo,
+.selectionInfo,
+.passesRow {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+  background: #14171d;
+}
+.mapJobInfo h2,
+.selectionInfo h2 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+.mapJobInfo ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mapJobInfo li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.mapJobInfo li span,
+.mapPins b {
+  color: #f2a33a;
+}
+.mapJobInfo li small {
+  margin-left: auto;
+}
+.mapPins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mapPins > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #48372b;
+  border-radius: 12px;
+  padding: 5px 10px;
+  font-size: 13px;
+  background: #211c17;
+}
+.mapPins b {
+  color: #ff9b79;
+}
+.roomChoices,
+.zoneTools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.roomChoices label,
+.zoneRow {
+  position: relative;
+  margin: 0;
+  background: #181c23;
+  border-radius: 12px;
+}
+.roomChoices label {
+  padding: 5px 10px;
+  justify-content: start;
+  cursor: pointer;
+  font-size: 14px;
+  border: 1px solid #343b46;
+}
+.roomChoices label:has(:checked) {
+  border-color: #97672f;
+  background: #2b2318;
+}
+.roomChoices input {
+  position: absolute;
+  opacity: 0;
+}
+.roomChoices label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.choiceBadge,
+.zoneTitle b {
+  border-radius: 50%;
+  width: 21px;
+  height: 21px;
+  background: #20262d;
+  display: grid;
+  place-items: center;
+}
+.roomChoices input:checked + .choiceBadge,
+.zoneTitle b {
+  background: var(--accent);
+  color: #1a1204;
+}
+.zoneRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  margin-top: 6px;
+}
+.zoneTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.zoneRow button {
+  border: 0;
+  background: transparent;
+}
+.zoneRow fieldset {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.zoneRow input {
+  width: 75px;
+}
+.zoneTools button {
+  background: #242a33;
+}
+.passesRow {
+  font-size: 14px;
+}
+.passesRow label {
+  margin-right: auto;
+}
+.passesRow input[type="number"] {
+  width: 46px;
+  text-align: center;
+  appearance: textfield;
+}
+.passesRow input::-webkit-inner-spin-button {
+  display: none;
+}
+.passesRow button {
+  width: 44px;
+}
+.selectionActions,
+.mapJobActions {
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+.selectionActions button,
+.mapJobActions button {
+  flex: 1;
+  min-height: 50px;
+}
+.selectionActions .primary {
+  flex-basis: 100%;
+}
+@media (max-width: 949px) {
+  .selectionNav {
+    display: none;
+  }
+  .selectingMap {
+    padding-bottom: 16px;
+  }
+}
+.roomChoices label input[type="checkbox"] {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.choiceBadge {
+  pointer-events: none;
+}
+.mapScene canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.keyboardRooms summary {
+  min-height: 44px;
+  display: list-item;
+  align-content: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted);
+}
+.selectedRooms {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 5px;
+}
+.selectedRooms li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #92652d;
+  background: #2a231b;
+  border-radius: 10px;
+  padding: 0 7px;
+  font-size: 14px;
+}
+.selectedRooms li small {
+  margin-left: auto;
+}
+.selectedRooms li button {
+  background: transparent;
+  border: 0;
+}
+.selectedRooms li b {
+  color: var(--accent);
+}
+@media (max-width: 759px) {
+  .selectingMap .side {
+    border-radius: 16px 16px 0 0;
+  }
+  .selectingMap .mapScene canvas {
+    height: clamp(300px, 43vh, 440px);
+  }
+  .watchingMap .mapScene canvas {
+    height: clamp(280px, 43vh, 460px);
+  }
+}

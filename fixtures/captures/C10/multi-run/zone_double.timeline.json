@@ -1,0 +1,268 @@
+[
+  {
+    "s": 0,
+    "http": 200,
+    "resp": "OK"
+  },
+  {
+    "s": 5.1,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 10.2,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 16.2,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 22.6,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 28.7,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 35.1,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 41.1,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 47.4,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 53.2,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 58.3,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 64.3,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 69.4,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 75.7,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 81.7,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 86.8,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 93.1,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 100.3,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 106.2,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 111.3,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 117.2,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 122.3,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 128.6,
+    "state": {
+      "dock": "cleaning",
+      "battery": 96,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 134.6,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 139.7,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 145.8,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 151.9,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 158.0,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 164.0,
+    "state": {
+      "dock": "cleaning",
+      "battery": 95,
+      "status": "docked",
+      "flag": "resumable"
+    }
+  },
+  {
+    "s": 169.1,
+    "state": {
+      "dock": "idle",
+      "battery": 95,
+      "status": "cleaning",
+      "flag": "none"
+    }
+  }
+]
