@@ -27,6 +27,12 @@ const PRIVATE: [&str; 4] = [
     "/connection/authentication/clientCertificate/key",
 ];
 const REDACTED: &str = "<redacted>";
+const DESTINATION: [&str; 4] = [
+    "/connection/host",
+    "/connection/port",
+    "/connection/tls/enabled",
+    "/connection/tls/ca",
+];
 
 const LIMIT: usize = 256 * 1024;
 
@@ -280,9 +286,19 @@ async fn set_mqtt(State(a): State<Shared>, Json(input): Json<Value>) -> StatusCo
         }
         let mut seen = std::collections::BTreeSet::new();
         optional.retain(|v| seen.insert(v.as_str().unwrap().to_owned()));
+        // A stored secret may only be reused for the broker it was saved for. Otherwise a
+        // client on the network could point the service at its own broker and keep the
+        // placeholders to have the stored credentials sent there.
+        let stored_destination = project(&template, old);
+        let destination_unchanged = DESTINATION
+            .iter()
+            .all(|p| v.pointer(p) == stored_destination.pointer(p));
         for p in PRIVATE {
             let field = v.pointer_mut(p).unwrap();
             if field == REDACTED {
+                if !destination_unchanged {
+                    return Err(StatusCode::BAD_REQUEST);
+                }
                 *field = old
                     .pointer(p)
                     .filter(|v| v.is_string())
@@ -675,6 +691,44 @@ mod tests {
             500
         );
         assert_eq!(get_json(&app, ADV).await, toggle);
+    }
+
+    #[tokio::test]
+    async fn stored_secrets_are_not_reused_for_another_broker() {
+        let directory = tempfile::tempdir().unwrap();
+        let mut mqtt = mqtt_template();
+        mqtt["connection"]["host"] = json!("broker.example");
+        for p in PRIVATE {
+            *mqtt.pointer_mut(p).unwrap() = json!("private test material");
+        }
+        let cfg = Settings::parse(json!({"mqtt":mqtt})).unwrap();
+        let (tx, changes) = watch::channel(());
+        let app = routes(directory.path(), &cfg, 38100, tx, true);
+        let exposed = get_json(&app, MQTT).await;
+        for (path, value) in [
+            ("/connection/host", json!("other.example")),
+            ("/connection/port", json!(1884)),
+            ("/connection/tls/enabled", json!(true)),
+            ("/connection/tls/ca", json!("other authority")),
+        ] {
+            let mut moved = exposed.clone();
+            *moved.pointer_mut(path).unwrap() = value;
+            assert_eq!(call(&app, MQTT, Some(&moved)).await.0, 400, "{path}");
+        }
+        let file = directory.path().join("config.json");
+        assert!(!file.exists() && !changes.has_changed().unwrap());
+        // Entering the secrets again is accepted for the new broker.
+        let mut moved = exposed.clone();
+        moved["connection"]["host"] = json!("other.example");
+        for p in PRIVATE {
+            *moved.pointer_mut(p).unwrap() = json!("new test material");
+        }
+        assert_eq!(call(&app, MQTT, Some(&moved)).await.0, 200);
+        let saved = load_json(&file).unwrap();
+        assert_eq!(saved["mqtt"]["connection"]["host"], "other.example");
+        for p in PRIVATE {
+            assert_eq!(saved["mqtt"].pointer(p).unwrap(), "new test material");
+        }
     }
 
     #[tokio::test]
