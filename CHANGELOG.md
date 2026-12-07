@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17 beta
+
+Fixed the MQTT settings so a stored password or CA is only reused while the broker destination is unchanged. This is the first release published from the public repository.
+
 ## 0.1.6 beta
 
 Prepared a single-commit public export, added release auditing, dependency inventory and a configurable robot display name.
