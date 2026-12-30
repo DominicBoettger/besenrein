@@ -160,6 +160,38 @@ try {
     );
     await delay(150);
   }
+  await page.getByRole("button", { name: "Karte", exact: true }).click();
+  await page.getByRole("button", { name: "Sperrbereiche" }).click();
+  await page.getByRole("button", { name: "Hinzufügen", exact: true }).waitFor();
+  const area = await map.boundingBox();
+  await page.mouse.move(area.x + area.width * 0.4, area.y + area.height * 0.3);
+  await page.mouse.down();
+  await page.mouse.move(
+    area.x + area.width * 0.46,
+    area.y + area.height * 0.42,
+    { steps: 4 },
+  );
+  await page.mouse.up();
+  const restrictionCmd = page.waitForResponse(
+    (r) =>
+      r.request().method() === "PUT" &&
+      r.url().endsWith("/CombinedVirtualRestrictionsCapability"),
+  );
+  await page.getByRole("button", { name: "Speichern", exact: true }).click();
+  const restrictionReply = await restrictionCmd;
+  assert.equal(restrictionReply.status(), 200);
+  const drawn = restrictionReply.request().postDataJSON();
+  assert.equal(drawn.virtualWalls.length, 0);
+  assert.equal(drawn.restrictedZones.length, 1);
+  assert.equal(drawn.restrictedZones[0].type, "regular");
+  const { pA, pC } = drawn.restrictedZones[0].points;
+  assert.ok(pA.x < pC.x && pA.y < pC.y);
+  assert.ok([pA.x, pA.y, pC.x, pC.y].every((v) => v % 5 === 0));
+  await page
+    .getByRole("heading", { name: "Karte", exact: true })
+    .first()
+    .waitFor();
+  await page.getByRole("button", { name: "Start", exact: true }).click();
   await page.getByRole("button", { name: "Pause", exact: true }).click();
   await page.getByText("Pausiert", { exact: true }).first().waitFor();
   await page.getByRole("button", { name: "Fortsetzen", exact: true }).click();
@@ -360,10 +392,14 @@ try {
     .filter({ hasText: "Roboter antwortet nicht" })
     .waitFor({ timeout: 15000 });
   children.push(
-    spawn(join(bins, "besenrein-sim"), ["fixtures/scenarios/station-error.json"], {
-      env,
-      stdio: ["ignore", "ignore", "inherit"],
-    }),
+    spawn(
+      join(bins, "besenrein-sim"),
+      ["fixtures/scenarios/station-error.json"],
+      {
+        env,
+        stdio: ["ignore", "ignore", "inherit"],
+      },
+    ),
   );
   await faultPage
     .getByRole("alert")

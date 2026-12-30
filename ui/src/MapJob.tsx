@@ -101,6 +101,11 @@ export default function MapJob({
         {caps.includes("ZoneCleaningCapability") && (
           <button onClick={() => selectMode("zones")}>{t("zones")}</button>
         )}
+        {caps.includes("CombinedVirtualRestrictionsCapability") && (
+          <button onClick={() => selectMode("restrict")}>
+            {t("restrict")}
+          </button>
+        )}
       </div>
     </>
   );

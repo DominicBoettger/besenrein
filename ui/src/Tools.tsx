@@ -47,6 +47,7 @@ type Props = Common & {
   displayName?: string;
   setDisplayName?: (s: string) => void;
   setLang: (l: Language) => void;
+  drawRestrictions?: () => void;
 };
 export default function Tools({
   caps,
@@ -57,6 +58,7 @@ export default function Tools({
   setLang,
   displayName = "",
   setDisplayName,
+  drawRestrictions,
 }: Props) {
   const [name, editName] = useState(displayName);
   useEffect(() => editName(displayName), [displayName]);
@@ -136,7 +138,12 @@ export default function Tools({
     <section className="panel tools">
       {["general", "sensors", "station"].includes(section) ? (
         <SettingsDetail
-          {...{ section, caps, t, disabled, run, select, revision }}
+          {...{ section, caps, t, disabled, run, revision }}
+          select={(c) =>
+            c === "CombinedVirtualRestrictionsCapability"
+              ? drawRestrictions?.()
+              : select(c)
+          }
           back={() => open("")}
         />
       ) : section ? (

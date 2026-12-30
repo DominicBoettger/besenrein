@@ -156,6 +156,11 @@ impl Settings {
                 };
                 self.cleaning[index] = *value;
             }
+            // Acknowledge complete restriction lists. The simulator does not upload them back.
+            (0x20, [count, slots @ ..])
+                if *count <= 10 && slots.len() == usize::from(*count) * 9 => {}
+            (0x21, [count, slots @ ..])
+                if *count <= 20 && slots.len() == usize::from(*count) * 10 => {}
             (0x24, [2, id]) if (1..=16).contains(id) => self.maps &= !(1 << (id - 1)),
             (0x2d, [0]) => self.maps = 0,
             (0x5a, [2, 1]) => {

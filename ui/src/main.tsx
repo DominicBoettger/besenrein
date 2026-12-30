@@ -26,10 +26,20 @@ import Overview from "./Overview";
 import MapCanvas from "./Map";
 import MapJob from "./MapJob";
 import SelectionPanel from "./SelectionPanel";
+import {
+  fromCapability,
+  isFull,
+  Restriction,
+  RestrictionKind,
+  toCapability,
+} from "./restrictions";
 import "./map.css";
 import "./style.css";
 const Tools = lazy(() => import("./Tools"));
 const Saved = lazy(() => import("./Saved"));
+const RestrictionPanel = lazy(() => import("./RestrictionPanel"));
+const restrictions = "CombinedVirtualRestrictionsCapability";
+const noFences: Restriction[] = [];
 function App() {
   const [displayName, setDisplayName] = useState("");
   useEffect(() => {
@@ -217,7 +227,53 @@ function App() {
       setStopped(action === "stop");
     }
   }
-  const mode = ["rooms", "zones"].includes(view) ? view : "",
+  const [fences, setFences] = useState<Restriction[] | null>(null),
+    [fencesDirty, markFences] = useState(false),
+    [fenceKind, setFenceKind] = useState<RestrictionKind>("regular");
+  useEffect(() => {
+    if (view !== "restrict") return;
+    let active = true;
+    setFences(null);
+    markFences(false);
+    api(cap(restrictions))
+      .then((data) => {
+        if (active) setFences(fromCapability(data));
+      })
+      .catch(() => {
+        if (active) message("failed");
+      });
+    return () => {
+      active = false;
+    };
+  }, [view]);
+  function changeFences(next: Restriction[]) {
+    setFences(next);
+    markFences(true);
+  }
+  function addFence(z: Zone) {
+    if (!fences) return;
+    if (isFull(fences, fenceKind)) message("limit");
+    else changeFences([...fences, { ...z, kind: fenceKind }]);
+  }
+  async function saveFences() {
+    if (
+      fences &&
+      (await run(() => api(cap(restrictions), "PUT", toCapability(fences))))
+    )
+      go("map");
+  }
+  function navigate(to: string) {
+    if (
+      view === "restrict" &&
+      to !== view &&
+      fencesDirty &&
+      !window.confirm(t("discardChanges"))
+    )
+      return;
+    go(to);
+  }
+  const selecting = ["rooms", "zones"].includes(view),
+    mode = selecting || view === "restrict" ? view : "",
     selection =
       kind === "rooms"
         ? rooms.map((segmentId) => ({ segmentId, iterations: passes }))
@@ -233,6 +289,10 @@ function App() {
       .catch(() => {});
   }, []);
   function selectMode(m: string) {
+    if (m === "restrict") {
+      go(m);
+      return;
+    }
     if (m !== view) setPasses(defaultPasses[m] || 1);
     setKind(m);
     go(m);
@@ -314,7 +374,7 @@ function App() {
     <>
       <header className={mode ? "selectionHeader" : ""}>
         {mode && (
-          <button aria-label={t("back")} onClick={() => go("map")}>
+          <button aria-label={t("back")} onClick={() => navigate("map")}>
             ‹
           </button>
         )}
@@ -330,11 +390,11 @@ function App() {
             <small className="statusLine">{t(status)}</small>
           )}
         </div>
-        {mode ? (
+        {selecting ? (
           <button aria-label={t("favorites")} onClick={() => go("favorites")}>
             ☆
           </button>
-        ) : view === "map" ? (
+        ) : mode ? null : view === "map" ? (
           <div className="mapTabs">
             {[false, true].map((f) => (
               <button
@@ -355,7 +415,7 @@ function App() {
       <main
         className={mode ? "selectingMap" : view === "map" ? "watchingMap" : ""}
       >
-        {mode && (
+        {selecting && (
           <div className="mapTabs">
             {[
               ["rooms", "MapSegmentationCapability"],
@@ -469,16 +529,31 @@ function App() {
                 </button>
               </div>
               <MapCanvas
-                {...{ map, t, rooms, zones, mode }}
+                {...{ map, t, mode }}
+                rooms={mode === "restrict" ? [] : rooms}
+                zones={mode === "restrict" ? fences || noFences : zones}
+                kind={mode === "restrict" ? fenceKind : undefined}
                 flat={!!mode || flat}
                 stale={connection !== "live"}
-                onZonesChange={setZones}
+                onZonesChange={
+                  mode === "restrict"
+                    ? (next) => changeFences(next as Restriction[])
+                    : setZones
+                }
                 onRoom={toggleRoom}
-                onZone={addZone}
+                onZone={mode === "restrict" ? addFence : addZone}
               />
               {mode && (
                 <p className="mapInstruction">
-                  {t(mode === "rooms" ? "tapRooms" : "draw")}
+                  {t(
+                    mode === "rooms"
+                      ? "tapRooms"
+                      : mode === "zones"
+                        ? "draw"
+                        : fenceKind === "wall"
+                          ? "drawWall"
+                          : "drawRestriction",
+                  )}
                 </p>
               )}
               <div className="legend">
@@ -488,7 +563,7 @@ function App() {
               </div>
             </section>
             <section className="side">
-              {(mode ||
+              {(selecting ||
                 (["idle", "docked"].includes(status) &&
                   (view === "home" || view === "map"))) &&
                 Object.keys(choices).length > 0 && (
@@ -540,7 +615,20 @@ function App() {
                   }}
                 />
               )}
-              {mode && (
+              {mode === "restrict" && (
+                <Suspense fallback={<p>{t("loading")}</p>}>
+                  <RestrictionPanel
+                    {...{ t, map, disabled }}
+                    list={fences}
+                    change={changeFences}
+                    kind={fenceKind}
+                    setKind={setFenceKind}
+                    dirty={fencesDirty}
+                    save={saveFences}
+                  />
+                </Suspense>
+              )}
+              {selecting && (
                 <SelectionPanel
                   {...{
                     t,
@@ -601,6 +689,7 @@ function App() {
                 displayName,
                 setDisplayName,
               }}
+              drawRestrictions={() => go("restrict")}
             />
           )}
         </Suspense>
@@ -652,7 +741,7 @@ function App() {
           <button
             key={k}
             aria-current={view === k ? "page" : undefined}
-            onClick={() => go(k)}
+            onClick={() => navigate(k)}
           >
             <Icon name={k} />
             {t(k)}
