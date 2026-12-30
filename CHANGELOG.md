@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.18 beta
+
+Added a map editor for no-go areas, no-mop areas and virtual walls. Areas can be drawn, moved and resized on the map instead of typing coordinates.
+
 ## 0.1.17 beta
 
 Fixed the MQTT settings so a stored password or CA is only reused while the broker destination is unchanged. This is the first release published from the public repository.

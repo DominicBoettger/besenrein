@@ -1439,5 +1439,21 @@
   "guard.quietDeferred": [
     "Neustart wegen fehlender Ruhebestätigung verschoben",
     "Reboot deferred pending quiet-volume confirmation"
+  ],
+  "noMopZone": [
+    "Wischverbot",
+    "No-mop area"
+  ],
+  "drawRestriction": [
+    "Bereich auf der Karte aufziehen. Zum Ändern den Bereich oder seine Ecken ziehen.",
+    "Drag an area on the map. Drag the area or its corners to change it."
+  ],
+  "drawWall": [
+    "Linie auf der Karte ziehen. Zum Ändern die Linie oder ihre Enden ziehen.",
+    "Drag a line on the map. Drag the line or its ends to change it."
+  ],
+  "discardChanges": [
+    "Nicht gespeicherte Änderungen verwerfen?",
+    "Discard unsaved changes?"
   ]
 }

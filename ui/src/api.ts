@@ -28,7 +28,13 @@ export async function api(
     : text;
 }
 export const cap = (name: string) => "robot/capabilities/" + name;
-export type Zone = { x1: number; y1: number; x2: number; y2: number };
+export type Zone = {
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  kind?: string;
+};
 export type Layer = {
   type: string;
   compressedPixels: number[];

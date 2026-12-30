@@ -161,7 +161,7 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
 name = "besenrein-driver"
-version = "0.1.17"
+version = "0.1.18"
 dependencies = [
  "axum",
  "jiff",
@@ -173,7 +173,7 @@ dependencies = [
 
 [[package]]
 name = "besenrein-driver-j15"
-version = "0.1.17"
+version = "0.1.18"
 dependencies = [
  "async-stream",
  "axum",

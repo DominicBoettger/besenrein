@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { points } from "./api";
 type Props = {
   id: string;
   data: any;
@@ -21,10 +20,7 @@ export default function Editors({
     [b, second] = useState(segments[1]?.id || "");
   const [name, setName] = useState(""),
     [mat, material] = useState("generic");
-  const [bounds, bound] = useState({ x1: 0, y1: 0, x2: 50, y2: 50 }),
-    [kind, setKind] = useState("regular");
-  const [walls, setWalls] = useState<any[]>(data.virtualWalls || []),
-    [zones, setZones] = useState<any[]>(data.restrictedZones || []);
+  const [bounds, bound] = useState({ x1: 0, y1: 0, x2: 50, y2: 50 });
   const format = (v: any) =>
     [v?.hour || 0, v?.minute || 0]
       .map((n) => String(n).padStart(2, "0"))
@@ -40,8 +36,6 @@ export default function Editors({
     e.preventDefault();
     if (id === "DoNotDisturbCapability")
       void write({ enabled, start: time(from), end: time(to) });
-    if (id === "CombinedVirtualRestrictionsCapability")
-      void write({ virtualWalls: walls, restrictedZones: zones });
     if (id === "MapSegmentRenameCapability")
       void write({ action: "rename_segment", segment_id: a, name });
     if (id === "MapSegmentMaterialControlCapability")
@@ -118,62 +112,6 @@ export default function Editors({
               onChange={(e) => setTo(e.target.value)}
             />
           </label>
-        </>
-      ) : id === "CombinedVirtualRestrictionsCapability" ? (
-        <>
-          {[...walls, ...zones].map((r, i) => (
-            <div key={i}>
-              {t(r.type || "wall")}{" "}
-              {Object.values(r.points || {})
-                .map((v: any) => [v.x, v.y].join(","))
-                .join(" · ")}{" "}
-              <button
-                type="button"
-                onClick={() =>
-                  i < walls.length
-                    ? setWalls(walls.filter((_, n) => n !== i))
-                    : setZones(zones.filter((_, n) => n !== i - walls.length))
-                }
-              >
-                {t("remove")}
-              </button>
-            </div>
-          ))}
-          <label>
-            {t("restrict")}
-            <select value={kind} onChange={(e) => setKind(e.target.value)}>
-              {["wall", "regular", "mop"].map((k) => (
-                <option key={k} value={k}>
-                  {t(k)}
-                </option>
-              ))}
-            </select>
-          </label>
-          {coords}
-          <button
-            type="button"
-            disabled={
-              disabled ||
-              (kind === "wall"
-                ? walls.length
-                : zones.filter((z) => z.type === kind).length) >= 10
-            }
-            onClick={() =>
-              kind === "wall"
-                ? setWalls([
-                    ...walls,
-                    {
-                      points: {
-                        pA: { x: bounds.x1, y: bounds.y1 },
-                        pB: { x: bounds.x2, y: bounds.y2 },
-                      },
-                    },
-                  ])
-                : setZones([...zones, { type: kind, points: points(bounds) }])
-            }
-          >
-            {t("new")}
-          </button>
         </>
       ) : (
         <>

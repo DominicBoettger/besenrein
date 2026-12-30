@@ -13,7 +13,30 @@ type Props = {
   onRoom: (id: string) => void;
   onZone: (z: Zone) => void;
   onZonesChange?: (zones: Zone[]) => void;
+  kind?: string;
 };
+const restrictionTypes = ["no_go_area", "no_mop_area", "virtual_wall"];
+const corners = (z: Zone) =>
+  z.kind === "wall"
+    ? [
+        [z.x1, z.y1],
+        [z.x2, z.y2],
+      ]
+    : [
+        [z.x1, z.y1],
+        [z.x2, z.y1],
+        [z.x1, z.y2],
+        [z.x2, z.y2],
+      ];
+function wallDistance(z: Zone, x: number, y: number) {
+  const dx = z.x2 - z.x1,
+    dy = z.y2 - z.y1;
+  const along = Math.max(
+    0,
+    Math.min(1, ((x - z.x1) * dx + (y - z.y1) * dy) / (dx * dx + dy * dy || 1)),
+  );
+  return Math.hypot(x - z.x1 - along * dx, y - z.y1 - along * dy);
+}
 export default function MapCanvas({
   map,
   flat,
@@ -25,7 +48,13 @@ export default function MapCanvas({
   onRoom,
   onZone,
   onZonesChange,
+  kind,
 }: Props) {
+  const drawing = mode === "zones" || mode === "restrict";
+  // Restrictions snap to whole map cells inside the outermost edge.
+  const cell = mode === "restrict" ? map?.pixelSize || 1 : 0;
+  const maxX = (map?.size.x || 0) - cell,
+    maxY = (map?.size.y || 0) - cell;
   const ref = useRef<HTMLCanvasElement>(null),
     inverse = useRef(new DOMMatrix());
   const drag = useRef<{ x: number; y: number; cx: number; cy: number } | null>(
@@ -154,6 +183,7 @@ export default function MapCanvas({
     }
     for (const e of map.entities) {
       if (mode && e.type.includes("path")) continue;
+      if (mode === "restrict" && restrictionTypes.includes(e.type)) continue;
       const a = e.points;
       if (a.length < 2) continue;
       if (a.length === 2) {
@@ -222,15 +252,27 @@ export default function MapCanvas({
       ...zones.filter((_, i) => i !== editing.current?.index),
       ...(preview ? [preview] : []),
     ]) {
-      g.fillStyle = "#f2a33a33";
-      g.fillRect(z.x1, z.y1, z.x2 - z.x1, z.y2 - z.y1);
-      g.strokeStyle = "#f2a33a";
-      g.lineWidth = 2 / scale;
-      g.strokeRect(z.x1, z.y1, z.x2 - z.x1, z.y2 - z.y1);
-      g.fillStyle = "#ffd18c";
-      for (const x of [z.x1, z.x2])
-        for (const y of [z.y1, z.y2])
-          g.fillRect(x - 3 / scale, y - 3 / scale, 6 / scale, 6 / scale);
+      const color = !z.kind
+        ? "#f2a33a"
+        : z.kind === "mop"
+          ? "#6db3ff"
+          : "#ff7a66";
+      g.strokeStyle = color;
+      if (z.kind === "wall") {
+        g.lineWidth = 4 / scale;
+        g.beginPath();
+        g.moveTo(z.x1, z.y1);
+        g.lineTo(z.x2, z.y2);
+        g.stroke();
+      } else {
+        g.fillStyle = color + "33";
+        g.fillRect(z.x1, z.y1, z.x2 - z.x1, z.y2 - z.y1);
+        g.lineWidth = 2 / scale;
+        g.strokeRect(z.x1, z.y1, z.x2 - z.x1, z.y2 - z.y1);
+      }
+      g.fillStyle = z.kind ? "#edeff4" : "#ffd18c";
+      for (const [x, y] of corners(z))
+        g.fillRect(x - 3 / scale, y - 3 / scale, 6 / scale, 6 / scale);
     }
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.font = "500 12px Inter,sans-serif";
@@ -287,7 +329,7 @@ export default function MapCanvas({
         g.restore();
       }
     }
-    if (mode === "zones") {
+    if (drawing) {
       zones.forEach((z, i) => {
         const p = new DOMPoint(
           (z.x1 + z.x2) / 2,
@@ -309,37 +351,51 @@ export default function MapCanvas({
       e.clientX - box.left,
       e.clientY - box.top,
     ).matrixTransform(inverse.current);
+    const step = cell || 1;
     return {
-      x: Math.round(Math.max(0, Math.min(map?.size.x || 0, p.x))),
-      y: Math.round(Math.max(0, Math.min(map?.size.y || 0, p.y))),
+      x: Math.max(0, Math.min(maxX, Math.round(p.x / step) * step)),
+      y: Math.max(0, Math.min(maxY, Math.round(p.y / step) * step)),
     };
   }
-  function rectangle(x: number, y: number) {
+  function rectangle(x: number, y: number): Zone {
     const a = drag.current!;
     const edit = editing.current;
     if (edit) {
       const z = zones[edit.index];
       if (edit.corner === -1) {
         const dx = Math.max(
-          -z.x1,
-          Math.min(x - a.x, (map?.size.x || 0) - z.x2),
+          -Math.min(z.x1, z.x2),
+          Math.min(x - a.x, maxX - Math.max(z.x1, z.x2)),
         );
         const dy = Math.max(
-          -z.y1,
-          Math.min(y - a.y, (map?.size.y || 0) - z.y2),
+          -Math.min(z.y1, z.y2),
+          Math.min(y - a.y, maxY - Math.max(z.y1, z.y2)),
         );
-        return { x1: z.x1 + dx, x2: z.x2 + dx, y1: z.y1 + dy, y2: z.y2 + dy };
+        return {
+          ...z,
+          x1: z.x1 + dx,
+          x2: z.x2 + dx,
+          y1: z.y1 + dy,
+          y2: z.y2 + dy,
+        };
       }
+      if (z.kind === "wall")
+        return edit.corner === 0
+          ? { ...z, x1: x, y1: y }
+          : { ...z, x2: x, y2: y };
       const fixedX = edit.corner % 2 === 0 ? z.x2 : z.x1,
         fixedY = edit.corner < 2 ? z.y2 : z.y1;
       return {
+        ...z,
         x1: Math.min(x, fixedX),
         x2: Math.max(x, fixedX),
         y1: Math.min(y, fixedY),
         y2: Math.max(y, fixedY),
       };
     }
+    if (kind === "wall") return { kind, x1: a.x, y1: a.y, x2: x, y2: y };
     return {
+      ...(kind ? { kind } : {}),
       x1: Math.min(a.x, x),
       x2: Math.max(a.x, x),
       y1: Math.min(a.y, y),
@@ -394,21 +450,18 @@ export default function MapCanvas({
           drag.current = { ...p, cx: e.clientX, cy: e.clientY };
           origin.current = [e.clientX, e.clientY];
           editing.current = null;
-          if (mode === "zones" && onZonesChange) {
+          if (drawing && onZonesChange) {
             const m = inverse.current.inverse();
             for (let i = zones.length - 1; i >= 0; i--) {
               const z = zones[i];
-              const corner = [
-                [z.x1, z.y1],
-                [z.x2, z.y1],
-                [z.x1, z.y2],
-                [z.x2, z.y2],
-              ].findIndex(
+              const corner = corners(z).findIndex(
                 ([x, y]) => Math.hypot((x - p.x) * m.a, (y - p.y) * m.d) <= 12,
               );
               if (
                 corner >= 0 ||
-                (p.x >= z.x1 && p.x <= z.x2 && p.y >= z.y1 && p.y <= z.y2)
+                (z.kind === "wall"
+                  ? wallDistance(z, p.x, p.y) * m.a <= 12
+                  : p.x >= z.x1 && p.x <= z.x2 && p.y >= z.y1 && p.y <= z.y2)
               ) {
                 editing.current = { index: i, corner };
                 break;
@@ -420,7 +473,7 @@ export default function MapCanvas({
         onPointerMove={(e) => {
           const a = drag.current;
           if (!a) return;
-          if (mode === "zones") {
+          if (drawing) {
             const p = at(e);
             setPreview(rectangle(p.x, p.y));
           } else if (!mode) {
@@ -439,9 +492,13 @@ export default function MapCanvas({
         onPointerUp={(e) => {
           if (!drag.current || !map) return;
           const p = at(e);
-          if (mode === "zones") {
+          if (drawing) {
             const z = rectangle(p.x, p.y);
-            if (z.x1 < z.x2 && z.y1 < z.y2) {
+            if (
+              z.kind === "wall"
+                ? z.x1 !== z.x2 || z.y1 !== z.y2
+                : z.x1 < z.x2 && z.y1 < z.y2
+            ) {
               if (editing.current)
                 onZonesChange?.(
                   zones.map((old, i) =>
